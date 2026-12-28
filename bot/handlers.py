@@ -72,12 +72,41 @@ def who(u):
     return f'<a href="tg://user?id={u.id}">{escape(u.first_name or "—")}</a>' + (f" @{u.username}" if u.username else "")
 
 
-async def send_start(m: Message, lang):
-    await m.answer_photo(FSInputFile(config.WEBAPP_DIR / "img" / "start.jpg"), caption=T[lang]["start"], reply_markup=main_kb(lang))
+async def send_start(bot: Bot, chat, lang):
+    await bot.send_photo(chat, FSInputFile(config.WEBAPP_DIR / "img" / "start.jpg"), caption=T[lang]["start"], reply_markup=main_kb(lang))
+
+
+async def begin(bot: Bot, chat, lang):
+    """The first screen. The 2026 bot left a keyboard at the bottom of people's chats; this takes it away."""
+    tmp = await bot.send_message(chat, "✨", reply_markup=ReplyKeyboardRemove())
+    await send_start(bot, chat, lang)
+    try:
+        await bot.delete_message(chat, tmp.message_id)
+    except TelegramBadRequest:
+        pass
+
+
+@router.message.middleware()
+@router.callback_query.middleware()
+async def from_the_beginning(handler, event, data):
+    """People who have not seen the first screen of this bot get it, whatever they wrote or pressed."""
+    db, u = data["db"], event.from_user
+    text = (event.text or "") if isinstance(event, Message) else ""
+    working = u.id in await db.admins() and (isinstance(event, CallbackQuery) or text.startswith("/admin"))
+    if text.startswith("/start") or working or await data["state"].get_state():  # a state: an organizer is mid-reply
+        return await handler(event, data)
+    lang = await ensure(u, db)
+    if not await db.first_start(u.id):
+        return await handler(event, data)
+    if isinstance(event, CallbackQuery):
+        await event.answer()
+    await begin(data["bot"], u.id, lang)
+    if isinstance(event, Message) and event.contact:  # a phone number sent from the old keyboard is not lost
+        return await handler(event, data)
 
 
 @router.message(CommandStart())
-async def start(m: Message, command: CommandObject, db: DB, state: FSMContext):
+async def start(m: Message, command: CommandObject, db: DB, state: FSMContext, bot: Bot):
     await state.clear()
     lang = await ensure(m.from_user, db)
     arg = command.args or ""
@@ -85,13 +114,8 @@ async def start(m: Message, command: CommandObject, db: DB, state: FSMContext):
         await db.add_admin(m.from_user.id)
         await m.answer("Вы администратор. Заявки будут приходить сюда. Панель: /admin")
         return
-    # The 2026 bot left a keyboard at the bottom of people's chats; this takes it away.
-    tmp = await m.answer("✨", reply_markup=ReplyKeyboardRemove())
-    await send_start(m, lang)
-    try:
-        await tmp.delete()
-    except TelegramBadRequest:
-        pass
+    await db.first_start(m.from_user.id)
+    await begin(bot, m.chat.id, lang)
 
 
 @router.message(Command("lang"))
@@ -100,19 +124,19 @@ async def cmd_lang(m: Message, db: DB):
 
 
 @router.callback_query(F.data == "lang")
-async def cb_lang(c: CallbackQuery, db: DB):
-    await c.message.answer(T[await ensure(c.from_user, db)]["pick_lang"], reply_markup=lang_kb())
+async def cb_lang(c: CallbackQuery, db: DB, bot: Bot):
+    await bot.send_message(c.from_user.id, T[await ensure(c.from_user, db)]["pick_lang"], reply_markup=lang_kb())
     await c.answer()
 
 
 @router.callback_query(F.data.startswith("lang:"))
-async def cb_set_lang(c: CallbackQuery, db: DB):
+async def cb_set_lang(c: CallbackQuery, db: DB, bot: Bot):
     lang = c.data[5:]
     if lang in T:
         await ensure(c.from_user, db)
         await db.set_lang(c.from_user.id, lang)
         await c.answer(T[lang]["lang_ok"])
-        await send_start(c.message, lang)
+        await send_start(bot, c.from_user.id, lang)
 
 
 @router.message(F.contact)
@@ -282,3 +306,10 @@ async def ask(m: Message, db: DB, ai: Assistant, bot: Bot):
 async def other(m: Message, db: DB):
     lang = await ensure(m.from_user, db)
     await m.answer(T[lang]["text_only"], reply_markup=main_kb(lang))
+
+
+@router.callback_query()
+async def old_button(c: CallbackQuery, db: DB, bot: Bot):
+    """Buttons under the 2026 bot's messages mean nothing here, so they lead to the first screen."""
+    await c.answer()
+    await begin(bot, c.from_user.id, await ensure(c.from_user, db))

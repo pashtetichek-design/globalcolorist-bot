@@ -8,7 +8,8 @@ from . import config
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS users(
   user_id INTEGER PRIMARY KEY, lang TEXT NOT NULL DEFAULT 'ru', username TEXT, first_name TEXT,
-  created_at TEXT DEFAULT CURRENT_TIMESTAMP, last_seen TEXT DEFAULT CURRENT_TIMESTAMP, blocked INTEGER DEFAULT 0);
+  created_at TEXT DEFAULT CURRENT_TIMESTAMP, last_seen TEXT DEFAULT CURRENT_TIMESTAMP, blocked INTEGER DEFAULT 0,
+  started INTEGER NOT NULL DEFAULT 0);
 CREATE TABLE IF NOT EXISTS leads(
   id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, kind TEXT NOT NULL, tier TEXT NOT NULL DEFAULT '',
   text TEXT NOT NULL DEFAULT '', phone TEXT NOT NULL DEFAULT '', created_at TEXT DEFAULT CURRENT_TIMESTAMP,
@@ -29,6 +30,9 @@ class DB:
         self.c.row_factory = aiosqlite.Row
         await self.c.execute("PRAGMA journal_mode=WAL")
         await self.c.executescript(SCHEMA)
+        if "started" not in [r["name"] for r in await self._all("PRAGMA table_info(users)")]:
+            # Everyone who came before this column begins again from the first screen.
+            await self.c.execute("ALTER TABLE users ADD COLUMN started INTEGER NOT NULL DEFAULT 0")
         if config.ADMIN_ID:
             await self.c.execute("INSERT OR IGNORE INTO admins VALUES(?)", (config.ADMIN_ID,))
         await self.c.commit()
@@ -52,6 +56,12 @@ class DB:
             "username=excluded.username, first_name=excluded.first_name, last_seen=CURRENT_TIMESTAMP, blocked=0",
             (user_id, lang, username, first_name))
         await self.c.commit()
+
+    async def first_start(self, user_id):
+        """True once per person: they have not seen the first screen yet, and now they will."""
+        cur = await self.c.execute("UPDATE users SET started=1 WHERE user_id=? AND started=0", (user_id,))
+        await self.c.commit()
+        return cur.rowcount > 0
 
     async def lang(self, user_id):
         r = await self._one("SELECT lang FROM users WHERE user_id=?", (user_id,))

@@ -238,7 +238,7 @@ def test_dialog_wiring(tmp_path, monkeypatch):
         assert await db.admins() == [1]
         await say(1, "/admin")
         assert calls[-1].text.startswith("<b>Панель")
-        assert await tap(7, "a:csv") == []  # not an admin
+        assert not [c for c in await tap(7, "a:csv") if type(c).__name__ == "SendDocument"]  # not an admin
         for d in ("a:stats", "a:leads", "a:q", "a:csv", "a:cast"):
             assert await tap(1, d), d
         await tap(1, "re:7")
@@ -254,5 +254,33 @@ def test_dialog_wiring(tmp_path, monkeypatch):
         assert calls[-1].text == T["ru"]["ai_off"]
         await tap(7, "lang:pl")
         assert await db.lang(7) == "pl"
+
+        # People from the 2026 bot: whatever they press first brings the first screen, once, and keeps their language.
+        for u in (20, 21, 22):
+            await db.touch(u, "uk", None, "Old")
+        assert await say(20, "🎫 Старая кнопка") == ["SendMessage", "SendPhoto", "DeleteMessage"]
+        assert calls[0].reply_markup.remove_keyboard and calls[1].caption == T["uk"]["start"]
+        assert "SendPhoto" not in await say(20, "Сколько стоит билет?")
+        first = [type(c).__name__ for c in await tap(21, "buy_vip_2026")]
+        assert first == ["AnswerCallbackQuery", "SendMessage", "SendPhoto", "DeleteMessage"]
+        assert "SendPhoto" in [type(c).__name__ for c in await tap(21, "buy_vip_2026")]
+        await say(22, "/start")
+        assert "SendPhoto" not in await say(22, "Привет")
+        await db.close()
+    asyncio.run(go())
+
+
+def test_everyone_before_the_update_starts_again(tmp_path):
+    async def go():
+        c = await aiosqlite.connect(tmp_path / "live.db")
+        await c.executescript("""CREATE TABLE users(user_id INTEGER PRIMARY KEY, lang TEXT NOT NULL DEFAULT 'ru', username TEXT, first_name TEXT,
+          created_at TEXT DEFAULT CURRENT_TIMESTAMP, last_seen TEXT DEFAULT CURRENT_TIMESTAMP, blocked INTEGER DEFAULT 0);
+          INSERT INTO users(user_id,lang) VALUES(5,'pl');""")
+        await c.close()
+        db = await DB(tmp_path / "live.db").open()
+        assert await db.first_start(5) and not await db.first_start(5)
+        await db.close()
+        db = await DB(tmp_path / "live.db").open()  # a restart does not send anyone back again
+        assert not await db.first_start(5) and await db.lang(5) == "pl"
         await db.close()
     asyncio.run(go())
