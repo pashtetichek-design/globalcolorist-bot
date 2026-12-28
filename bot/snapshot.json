@@ -1,0 +1,1363 @@
+{
+ "strings": {
+  "nav_program": {
+   "ru": "Программа",
+   "uk": "Програма",
+   "en": "Program",
+   "pl": "Program"
+  },
+  "nav_speakers": {
+   "ru": "Спикеры",
+   "uk": "Спікери",
+   "en": "Speakers",
+   "pl": "Prelegenci"
+  },
+  "nav_awards": {
+   "ru": "Фотоконкурс",
+   "uk": "Фотоконкурс",
+   "en": "Photo contest",
+   "pl": "Konkurs foto"
+  },
+  "nav_tickets": {
+   "ru": "Билеты",
+   "uk": "Квитки",
+   "en": "Tickets",
+   "pl": "Bilety"
+  },
+  "nav_archive": {
+   "ru": "Как это было",
+   "uk": "Як це було",
+   "en": "Past forums",
+   "pl": "Jak to było"
+  },
+  "nav_faq": {
+   "ru": "Вопросы",
+   "uk": "Запитання",
+   "en": "FAQ",
+   "pl": "Pytania"
+  },
+  "nav_contact": {
+   "ru": "Связаться",
+   "uk": "Зв’язатися",
+   "en": "Contact",
+   "pl": "Kontakt"
+  },
+  "h_city": {
+   "ru": "ВАРШАВА",
+   "uk": "ВАРШАВА",
+   "en": "WARSAW",
+   "pl": "WARSZAWA"
+  },
+  "h_date": {
+   "ru": "20 МАЯ 2027",
+   "uk": "20 ТРАВНЯ 2027",
+   "en": "20 MAY 2027",
+   "pl": "20 MAJA 2027"
+  },
+  "h_kind": {
+   "ru": "МЕЖДУНАРОДНЫЙ ФОРУМ КОЛОРИСТОВ",
+   "uk": "МІЖНАРОДНИЙ ФОРУМ КОЛОРИСТІВ",
+   "en": "INTERNATIONAL HAIR COLORISTS’ FORUM",
+   "pl": "MIĘDZYNARODOWE FORUM KOLORYSTÓW"
+  },
+  "h_tag": {
+   "ru": "ОБЪЕДИНЯЕМ ЛУЧШИХ",
+   "uk": "ОБ’ЄДНУЄМО НАЙКРАЩИХ",
+   "en": "BRINGING THE BEST TOGETHER",
+   "pl": "ŁĄCZYMY NAJLEPSZYCH"
+  },
+  "h_lead": {
+   "ru": "Выступления команд, фотоконкурс и вечеринка после сцены.",
+   "uk": "Виступи команд, фотоконкурс і вечірка після виступів.",
+   "en": "Team presentations, a photo contest and an after-party.",
+   "pl": "Występy zespołów, konkurs fotograficzny i after party po scenie."
+  },
+  "h_s1": {
+   "ru": "участников",
+   "uk": "учасників",
+   "en": "attendees",
+   "pl": "uczestników"
+  },
+  "h_s2": {
+   "ru": "стран мира",
+   "uk": "країн світу",
+   "en": "countries",
+   "pl": "krajów świata"
+  },
+  "h_s3": {
+   "ru": "дней до старта",
+   "uk": "днів до старту",
+   "en": "days to go",
+   "pl": "dni do startu"
+  },
+  "h_cta1": {
+   "ru": "Смотреть программу",
+   "uk": "Переглянути програму",
+   "en": "View program",
+   "pl": "Zobacz program"
+  },
+  "h_cta2": {
+   "ru": "Узнать об участии",
+   "uk": "Дізнатися про участь",
+   "en": "How to take part",
+   "pl": "Dowiedz się, jak wziąć udział"
+  },
+  "m_name": {
+   "ru": "Александр Клименко",
+   "uk": "Олександр Клименко",
+   "en": "Oleksandr Klymenko",
+   "pl": "Ołeksandr Kłymenko"
+  },
+  "m_role": {
+   "ru": "Организатор форума",
+   "uk": "Організатор форуму",
+   "en": "Forum organizer",
+   "pl": "Organizator forum"
+  },
+  "m_eyebrow": {
+   "ru": "ОТ ОРГАНИЗАТОРА",
+   "uk": "ВІД ОРГАНІЗАТОРА",
+   "en": "FROM THE ORGANIZER",
+   "pl": "OD ORGANIZATORA"
+  },
+  "m_title": {
+   "ru": "Философия и цели",
+   "uk": "Філософія й цілі",
+   "en": "Philosophy and goals",
+   "pl": "Filozofia i cele"
+  },
+  "m_text": {
+   "ru": "Мы собираем колористов, чтобы мастера могли видеть, как коллеги работают с цветом, обсуждать новые техники и учиться друг у друга. В 2027 году на одной сцене встретятся международные и молодые команды, а знакомство продолжится на вечеринке.",
+   "uk": "Ми збираємо колористів, щоб майстри могли бачити, як колеги працюють із кольором, обговорювати нові техніки й навчатися одне в одного. У 2027 році на одній сцені зустрінуться міжнародні й молоді команди, а знайомство продовжиться на вечірці.",
+   "en": "We bring hair colorists together to see how their peers work with color, discuss new techniques and learn from each other. In 2027, international and emerging teams will share a stage, and the conversation will continue at the after-party.",
+   "pl": "Zapraszamy kolorystów, aby mogli zobaczyć, jak koledzy pracują z kolorem, omawiać nowe techniki i uczyć się od siebie nawzajem. W 2027 roku na jednej scenie spotkają się zespoły międzynarodowe i młode, a znajomości będą trwać dalej na after party."
+  },
+  "w_eyebrow": {
+   "ru": "Кому будет интересен форум",
+   "uk": "Для кого цей форум",
+   "en": "Who the forum is for",
+   "pl": "Dla kogo jest forum"
+  },
+  "w1": {
+   "ru": "Колористам, которые хотят увидеть разные подходы к работе с цветом.",
+   "uk": "Колористам, які хочуть побачити різні підходи до роботи з кольором.",
+   "en": "Hair colorists who want to see different approaches to color.",
+   "pl": "Dla kolorystów, którzy chcą zobaczyć różne podejścia do pracy z kolorem."
+  },
+  "w2": {
+   "ru": "Владельцам и арт-директорам салонов, которые развивают свои команды.",
+   "uk": "Власникам і артдиректорам салонів, які розвивають свої команди.",
+   "en": "Salon owners and art directors developing their teams.",
+   "pl": "Dla właścicieli i dyrektorów artystycznych salonów, którzy rozwijają swoje zespoły."
+  },
+  "w3": {
+   "ru": "Технологам брендов и преподавателям колористики.",
+   "uk": "Технологам брендів і викладачам колористики.",
+   "en": "Brand technical educators and hair color instructors.",
+   "pl": "Dla technologów marek i nauczycieli koloryzacji."
+  },
+  "p_eyebrow": {
+   "ru": "В программе",
+   "uk": "У програмі",
+   "en": "On the programme",
+   "pl": "W programie"
+  },
+  "p_title": {
+   "ru": "Программа",
+   "uk": "Програма",
+   "en": "Program",
+   "pl": "Program"
+  },
+  "p1_t": {
+   "ru": "Выступления спикеров",
+   "uk": "Виступи спікерів",
+   "en": "Speaker sessions",
+   "pl": "Wystąpienia prelegentów"
+  },
+  "p1_d": {
+   "ru": "Спикеры поделятся опытом работы с цветом и разберут решения на примерах из практики.",
+   "uk": "Спікери поділяться досвідом роботи з кольором і розберуть рішення на прикладах із практики.",
+   "en": "Speakers share their approach to color and explain their decisions through examples from their work.",
+   "pl": "Prelegenci podzielą się doświadczeniem w pracy z kolorem i omówią rozwiązania na przykładach z praktyki."
+  },
+  "p1_a": {
+   "ru": "Смотреть спикеров",
+   "uk": "Переглянути спікерів",
+   "en": "See the speakers",
+   "pl": "Zobacz prelegentów"
+  },
+  "p2_t": {
+   "ru": "Выступления международных команд",
+   "uk": "Виступи міжнародних команд",
+   "en": "International team presentations",
+   "pl": "Występy zespołów międzynarodowych"
+  },
+  "p2_d": {
+   "ru": "На одной сцене планируем собрать 2–3 известные международные команды и 3–4 молодые команды. Каждая покажет свой подход к цвету.",
+   "uk": "На одній сцені плануємо зібрати 2–3 відомі міжнародні команди та 3–4 молоді команди. Кожна покаже свій підхід до кольору.",
+   "en": "We plan to bring together two or three established international teams and three or four emerging teams. Each will show its approach to color.",
+   "pl": "Na jednej scenie planujemy zgromadzić 2–3 znane zespoły międzynarodowe i 3–4 młode zespoły. Każdy pokaże własne podejście do koloru."
+  },
+  "p2_a": {
+   "ru": "Предложить команду",
+   "uk": "Запропонувати команду",
+   "en": "Suggest a team",
+   "pl": "Zgłoś zespół"
+  },
+  "p3_t": {
+   "ru": "Фотоконкурс",
+   "uk": "Фотоконкурс",
+   "en": "Photo contest",
+   "pl": "Konkurs fotograficzny"
+  },
+  "p3_d": {
+   "ru": "GLOBAL COLORIST AWARDS 2027. Две категории по опыту, по три номинации в каждой.",
+   "uk": "GLOBAL COLORIST AWARDS 2027. Дві категорії за досвідом, по три номінації в кожній.",
+   "en": "GLOBAL COLORIST AWARDS 2027. Two experience categories, with three nominations in each.",
+   "pl": "GLOBAL COLORIST AWARDS 2027. Dwie kategorie według doświadczenia, w każdej po trzy nominacje."
+  },
+  "p3_a": {
+   "ru": "Смотреть номинации",
+   "uk": "Переглянути номінації",
+   "en": "See the nominations",
+   "pl": "Zobacz nominacje"
+  },
+  "p4_d": {
+   "ru": "TRENDS 2027. Коллекции, образы и стиль от международных команд.",
+   "uk": "TRENDS 2027. Колекції, образи та стиль від міжнародних команд.",
+   "en": "TRENDS 2027. Collections, looks and style from international teams.",
+   "pl": "TRENDS 2027. Kolekcje, stylizacje i styl od zespołów międzynarodowych."
+  },
+  "p4_a": {
+   "ru": "Смотреть галерею",
+   "uk": "Переглянути галерею",
+   "en": "See the gallery",
+   "pl": "Zobacz galerię"
+  },
+  "p5_d": {
+   "ru": "Познакомьтесь с коллегами, обсудите работы со сцены и найдите людей для совместных проектов.",
+   "uk": "Познайомтеся з колегами, обговоріть роботи зі сцени й знайдіть людей для спільних проєктів.",
+   "en": "Meet fellow colorists, discuss the work on stage and find collaborators for future projects.",
+   "pl": "Poznaj koleżanki i kolegów, omów prace ze sceny i znajdź osoby do wspólnych projektów."
+  },
+  "t_eyebrow": {
+   "ru": "Билеты",
+   "uk": "Квитки",
+   "en": "Tickets",
+   "pl": "Bilety"
+  },
+  "t_title": {
+   "ru": "Выберите свой уровень",
+   "uk": "Оберіть свій рівень",
+   "en": "Choose your level",
+   "pl": "Wybierz swój poziom"
+  },
+  "t_note": {
+   "ru": "Продажи ещё не открыты. Что входит в каждый тариф, объявим позже.",
+   "uk": "Продаж ще не відкрито. Що входить у кожен тариф, оголосимо пізніше.",
+   "en": "Tickets are not on sale yet. Details for each ticket tier will be announced later.",
+   "pl": "Sprzedaż jeszcze się nie rozpoczęła. Co wchodzi w skład każdego pakietu, ogłosimy później."
+  },
+  "t_fan": {
+   "ru": "Сидячие места на втором этаже",
+   "uk": "Сидячі місця на другому поверсі",
+   "en": "Seats on the second floor",
+   "pl": "Miejsca siedzące na drugim piętrze"
+  },
+  "t_bus": {
+   "ru": "Места на первом этаже, кейтеринг и подарки",
+   "uk": "Місця на першому поверсі, кейтеринг і подарунки",
+   "en": "First-floor seats, catering and gifts",
+   "pl": "Miejsca na pierwszym piętrze, catering i upominki"
+  },
+  "t_vip": {
+   "ru": "Столики у сцены и закрытая встреча со спикерами",
+   "uk": "Столики біля сцени та закрита зустріч зі спікерами",
+   "en": "Tables by the stage and a private meeting with the speakers",
+   "pl": "Stoliki przy scenie i zamknięte spotkanie z prelegentami"
+  },
+  "t_blk": {
+   "ru": "BLACK-зона, отдельное обслуживание и доступ за кулисы",
+   "uk": "BLACK-зона, окреме обслуговування й доступ за лаштунки",
+   "en": "BLACK zone, separate service and backstage access",
+   "pl": "Strefa BLACK, osobna obsługa i wstęp za kulisy"
+  },
+  "t_cmp": {
+   "ru": "Сравнить билеты",
+   "uk": "Порівняти квитки",
+   "en": "Compare tickets",
+   "pl": "Porównaj bilety"
+  },
+  "d_eyebrow": {
+   "ru": "Дресс-код",
+   "uk": "Дрес-код",
+   "en": "Dress code",
+   "pl": "Dress code"
+  },
+  "d_title": {
+   "ru": "Весенние образы в стиле «Людей в чёрном»",
+   "uk": "Весняні образи в стилі «Людей у чорному»",
+   "en": "Spring outfits inspired by Men in Black",
+   "pl": "Wiosenne stylizacje w stylu „Facetów w czerni”"
+  },
+  "d_r1": {
+   "ru": "80% образа — чёрный цвет",
+   "uk": "80% образу — чорний колір",
+   "en": "80% of the outfit is black",
+   "pl": "80% stroju to kolor czarny"
+  },
+  "d_r2": {
+   "ru": "Яркие аксессуары — не более 20%.",
+   "uk": "Яскраві аксесуари — не більше 20%.",
+   "en": "Bright accessories make up no more than 20%.",
+   "pl": "Jaskrawe dodatki — nie więcej niż 20%."
+  },
+  "d_pal": {
+   "ru": "Нажмите на цвет и перекрасьте сайт",
+   "uk": "Натисніть на колір і перефарбуйте сайт",
+   "en": "Tap a color to repaint the site",
+   "pl": "Kliknij kolor i przemaluj stronę"
+  },
+  "d_men": {
+   "ru": "Для парней",
+   "uk": "Для хлопців",
+   "en": "For men",
+   "pl": "Dla panów"
+  },
+  "dm1_t": {
+   "ru": "Классика агента",
+   "uk": "Класика агента",
+   "en": "Classic agent",
+   "pl": "Klasyka agenta"
+  },
+  "dm1_d": {
+   "ru": "Лёгкий чёрный костюм, белая рубашка, галстук цвета Тиффани, тёмные очки и чёрные лоферы.",
+   "uk": "Легкий чорний костюм, біла сорочка, краватка кольору Тіффані, темні окуляри й чорні лофери.",
+   "en": "Lightweight black suit, white shirt, Tiffany turquoise tie, dark sunglasses and black loafers.",
+   "pl": "Lekki czarny garnitur, biała koszula, krawat w kolorze Tiffany, ciemne okulary i czarne mokasyny."
+  },
+  "dm2_t": {
+   "ru": "Пиджак с поло",
+   "uk": "Піджак із поло",
+   "en": "Blazer and polo",
+   "pl": "Marynarka z polo"
+  },
+  "dm2_d": {
+   "ru": "Лёгкий чёрный пиджак, трикотажное поло, брюки, лоферы и кобальтовый нагрудный платок.",
+   "uk": "Легкий чорний піджак, трикотажне поло, штани, лофери й кобальтова нагрудна хустинка.",
+   "en": "Lightweight black blazer, knit polo, tailored trousers, loafers and a cobalt pocket square.",
+   "pl": "Lekka czarna marynarka, dzianinowe polo, spodnie, mokasyny i kobaltowa poszetka."
+  },
+  "dm3_t": {
+   "ru": "Рубашка поверх футболки",
+   "uk": "Сорочка поверх футболки",
+   "en": "Overshirt and T-shirt",
+   "pl": "Koszula na T-shircie"
+  },
+  "dm3_d": {
+   "ru": "Лёгкая чёрная рубашка навыпуск поверх ярко-красной футболки, прямые чёрные брюки и кеды.",
+   "uk": "Легка чорна сорочка навипуск поверх яскраво-червоної футболки, прямі чорні штани й кеди.",
+   "en": "Lightweight black overshirt worn open over a bright red T-shirt, straight-leg black trousers and sneakers.",
+   "pl": "Lekka czarna koszula wyłożona na jaskrawoczerwony T-shirt, proste czarne spodnie i trampki."
+  },
+  "d_women": {
+   "ru": "Для девушек",
+   "uk": "Для дівчат",
+   "en": "For women",
+   "pl": "Dla pań"
+  },
+  "dw1_t": {
+   "ru": "Смокинг",
+   "uk": "Смокінг",
+   "en": "Tuxedo",
+   "pl": "Smoking"
+  },
+  "dw1_d": {
+   "ru": "Лёгкий чёрный брючный костюм, белая рубашка, галстук цвета фуксии, тёмные очки и чёрные туфли с открытой пяткой.",
+   "uk": "Легкий чорний брючний костюм, біла сорочка, краватка кольору фуксії, темні окуляри й чорні туфлі з відкритою п’ятою.",
+   "en": "Lightweight black pantsuit, white shirt, fuchsia tie, dark sunglasses and black slingback shoes.",
+   "pl": "Lekki czarny garnitur ze spodniami, biała koszula, krawat w kolorze fuksji, ciemne okulary i czarne buty z odkrytą piętą."
+  },
+  "dw2_t": {
+   "ru": "Платье миди",
+   "uk": "Сукня міді",
+   "en": "Midi dress",
+   "pl": "Sukienka midi"
+  },
+  "dw2_d": {
+   "ru": "Чёрное платье миди без рукавов и кобальтовые лодочки с открытой пяткой.",
+   "uk": "Чорна сукня міді без рукавів і кобальтові туфлі з відкритою п’ятою.",
+   "en": "Sleeveless black midi dress and cobalt blue slingback pumps.",
+   "pl": "Czarna sukienka midi bez rękawów i kobaltowe czółenka z odkrytą piętą."
+  },
+  "dw3_t": {
+   "ru": "Чёрный комбинезон",
+   "uk": "Чорний комбінезон",
+   "en": "Black jumpsuit",
+   "pl": "Czarny kombinezon"
+  },
+  "dw3_d": {
+   "ru": "Чёрный комбинезон без рукавов с широкими брючинами, пояс цвета Тиффани и чёрные босоножки.",
+   "uk": "Чорний комбінезон без рукавів із широкими штанинами, пояс кольору Тіффані й чорні босоніжки.",
+   "en": "Sleeveless black wide-leg jumpsuit, Tiffany turquoise belt and black strappy sandals.",
+   "pl": "Czarny kombinezon bez rękawów z szerokimi nogawkami, pasek w kolorze Tiffany i czarne sandały."
+  },
+  "d_note": {
+   "ru": "Приветствуется любой яркий элемент в вашем стиле. Выбор за вами! Это может быть сумка, очки, браслеты или серьги.",
+   "uk": "Вітається будь-який яскравий елемент у вашому стилі. Вибір за вами! Це може бути сумка, окуляри, браслети або сережки.",
+   "en": "Any bright accent that suits your personal style is welcome. The choice is yours! Try a bag, glasses, bracelets or earrings.",
+   "pl": "Mile widziany każdy jaskrawy element w Twoim stylu. Wybór należy do Ciebie! Może to być torebka, okulary, bransoletki lub kolczyki."
+  },
+  "s_eyebrow": {
+   "ru": "Форум 2027",
+   "uk": "Форум 2027",
+   "en": "Forum 2027",
+   "pl": "Forum 2027"
+  },
+  "s_title": {
+   "ru": "Спикеры",
+   "uk": "Спікери",
+   "en": "Speakers",
+   "pl": "Prelegenci"
+  },
+  "s_name": {
+   "ru": "Имя спикера",
+   "uk": "Ім’я спікера",
+   "en": "Speaker name",
+   "pl": "Imię prelegenta"
+  },
+  "s_reg": {
+   "ru": "Регалии",
+   "uk": "Професійні здобутки",
+   "en": "Credentials",
+   "pl": "Osiągnięcia"
+  },
+  "s_topic": {
+   "ru": "Тема выступления",
+   "uk": "Тема виступу",
+   "en": "Talk topic",
+   "pl": "Temat wystąpienia"
+  },
+  "s_note": {
+   "ru": "Имена спикеров объявим в ближайшее время.",
+   "uk": "Імена спікерів оголосимо найближчим часом.",
+   "en": "Speaker names will be announced soon.",
+   "pl": "Nazwiska prelegentów ogłosimy wkrótce."
+  },
+  "a_b1": {
+   "ru": "ВПЕРВЫЕ НА ФОРУМЕ!",
+   "uk": "УПЕРШЕ НА ФОРУМІ!",
+   "en": "A FORUM FIRST!",
+   "pl": "PO RAZ PIERWSZY NA FORUM!"
+  },
+  "a_b2": {
+   "ru": "МЕЖДУНАРОДНЫЙ ФОТОКОНКУРС",
+   "uk": "МІЖНАРОДНИЙ ФОТОКОНКУРС",
+   "en": "INTERNATIONAL PHOTO CONTEST",
+   "pl": "MIĘDZYNARODOWY KONKURS FOTOGRAFICZNY"
+  },
+  "a_novice": {
+   "ru": "Колористы со стажем до 2 лет.",
+   "uk": "Колористи зі стажем до 2 років.",
+   "en": "Hair colorists with up to 2 years of experience.",
+   "pl": "Koloryści ze stażem do 2 lat."
+  },
+  "a_free": {
+   "ru": "Бесплатное участие",
+   "uk": "Безкоштовна участь",
+   "en": "Free entry",
+   "pl": "Udział bezpłatny"
+  },
+  "a_pro": {
+   "ru": "Категория для опытных колористов.",
+   "uk": "Категорія для досвідчених колористів.",
+   "en": "For experienced hair colorists.",
+   "pl": "Kategoria dla doświadczonych kolorystów."
+  },
+  "a_paid": {
+   "ru": "Платное участие · 50 €",
+   "uk": "Платна участь · 50 €",
+   "en": "Paid entry · €50",
+   "pl": "Udział płatny · 50 €"
+  },
+  "a_nom1": {
+   "ru": "Номинация №1",
+   "uk": "Номінація №1",
+   "en": "Nomination 1",
+   "pl": "Nominacja nr 1"
+  },
+  "a_prize": {
+   "ru": "Приз победителю уточняется.",
+   "uk": "Приз переможцю уточнюється.",
+   "en": "Winner’s prize to be announced.",
+   "pl": "Nagroda dla zwycięzcy zostanie ogłoszona."
+  },
+  "a_nom2": {
+   "ru": "Номинация №2",
+   "uk": "Номінація №2",
+   "en": "Nomination 2",
+   "pl": "Nominacja nr 2"
+  },
+  "a_nom3": {
+   "ru": "Номинация №3",
+   "uk": "Номінація №3",
+   "en": "Nomination 3",
+   "pl": "Nominacja nr 3"
+  },
+  "a_note": {
+   "ru": "Названия номинаций, правила, сроки и порядок подачи работ объявим позже. Приём работ пока закрыт.",
+   "uk": "Назви номінацій, правила, терміни та порядок подання робіт оголосимо пізніше. Прийом робіт поки закритий.",
+   "en": "Nomination titles, rules, deadlines and submission details will be announced later. Entries are closed for now.",
+   "pl": "Nazwy nominacji, regulamin, terminy i sposób zgłaszania prac ogłosimy później. Przyjmowanie prac jest na razie zamknięte."
+  },
+  "a_rules": {
+   "ru": "Правила фотоконкурса",
+   "uk": "Правила фотоконкурсу",
+   "en": "Photo contest rules",
+   "pl": "Regulamin konkursu"
+  },
+  "a_entry": {
+   "ru": "Форма заявки",
+   "uk": "Форма заявки",
+   "en": "Entry form",
+   "pl": "Formularz zgłoszeniowy"
+  },
+  "a_vote": {
+   "ru": "Голосование зрителей",
+   "uk": "Голосування глядачів",
+   "en": "Audience vote",
+   "pl": "Głosowanie publiczności"
+  },
+  "f_eyebrow": {
+   "ru": "TRENDS 2027",
+   "uk": "TRENDS 2027",
+   "en": "TRENDS 2027",
+   "pl": "TRENDS 2027"
+  },
+  "f_sub": {
+   "ru": "Вдохновение от международных команд",
+   "uk": "Натхнення від міжнародних команд",
+   "en": "Inspiration from international teams",
+   "pl": "Inspiracje od zespołów międzynarodowych"
+  },
+  "f_hint": {
+   "ru": "Коллекции, образы, стиль",
+   "uk": "Колекції, образи, стиль",
+   "en": "Collections, looks, style",
+   "pl": "Kolekcje, stylizacje, styl"
+  },
+  "r_eyebrow": {
+   "ru": "АРХИВ ФОРУМА",
+   "uk": "АРХІВ ФОРУМУ",
+   "en": "FORUM ARCHIVE",
+   "pl": "ARCHIWUM FORUM"
+  },
+  "r_title": {
+   "ru": "Как это было",
+   "uk": "Як це було",
+   "en": "Past forums",
+   "pl": "Jak to było"
+  },
+  "r_intro": {
+   "ru": "Посмотрите, как проходили предыдущие форумы GLOBAL COLORIST.",
+   "uk": "Подивіться, як проходили попередні форуми GLOBAL COLORIST.",
+   "en": "See what previous GLOBAL COLORIST forums were like.",
+   "pl": "Zobacz, jak wyglądały poprzednie edycje forum GLOBAL COLORIST."
+  },
+  "r_photos": {
+   "ru": "Фото форума 2026",
+   "uk": "Фото форуму 2026",
+   "en": "Forum 2026 photos",
+   "pl": "Zdjęcia z forum 2026"
+  },
+  "r_more": {
+   "ru": "Показать все фото",
+   "uk": "Показати всі фото",
+   "en": "Show all photos",
+   "pl": "Pokaż wszystkie zdjęcia"
+  },
+  "r_voices": {
+   "ru": "Голоса форума",
+   "uk": "Голоси форуму",
+   "en": "Voices from the forum",
+   "pl": "Głosy forum"
+  },
+  "r_rev2025": {
+   "ru": "Видеотзыв 2025",
+   "uk": "Відеовідгук 2025",
+   "en": "Video testimonial 2025",
+   "pl": "Opinia wideo 2025"
+  },
+  "r_rev2026": {
+   "ru": "Видеотзыв 2026",
+   "uk": "Відеовідгук 2026",
+   "en": "Video testimonial 2026",
+   "pl": "Opinia wideo 2026"
+  },
+  "v_eyebrow": {
+   "ru": "Место проведения",
+   "uk": "Місце проведення",
+   "en": "Venue",
+   "pl": "Miejsce wydarzenia"
+  },
+  "v_sub": {
+   "ru": "ПЛАНИРУЕМАЯ ПЛОЩАДКА",
+   "uk": "ЗАПЛАНОВАНА ЛОКАЦІЯ",
+   "en": "PLANNED VENUE",
+   "pl": "PLANOWANE MIEJSCE"
+  },
+  "v_note": {
+   "ru": "Ночной клуб в Варшаве",
+   "uk": "Нічний клуб у Варшаві",
+   "en": "Nightclub in Warsaw",
+   "pl": "Klub nocny w Warszawie"
+  },
+  "v_map": {
+   "ru": "Открыть на карте",
+   "uk": "Відкрити на мапі",
+   "en": "Open in Maps",
+   "pl": "Otwórz na mapie"
+  },
+  "q_eyebrow": {
+   "ru": "СПРАВКА",
+   "uk": "ДОВІДКА",
+   "en": "INFORMATION",
+   "pl": "INFORMACJE"
+  },
+  "q_title": {
+   "ru": "Вопросы",
+   "uk": "Запитання",
+   "en": "FAQ",
+   "pl": "Pytania"
+  },
+  "q1": {
+   "ru": "Когда и где пройдёт форум?",
+   "uk": "Коли й де відбудеться форум?",
+   "en": "When and where is the forum?",
+   "pl": "Kiedy i gdzie odbędzie się forum?"
+  },
+  "q1a": {
+   "ru": "Форум пройдёт в Варшаве в четверг, 20 мая 2027 года. Планируемая площадка — клуб KAIF Events.",
+   "uk": "Форум відбудеться у Варшаві в четвер, 20 травня 2027 року. Запланована локація — клуб KAIF Events.",
+   "en": "The forum takes place in Warsaw on Thursday, 20 May 2027. The planned venue is KAIF Events nightclub.",
+   "pl": "Forum odbędzie się w Warszawie w czwartek, 20 maja 2027 roku. Planowane miejsce to klub KAIF Events."
+  },
+  "q2": {
+   "ru": "Можно ли уже купить билет?",
+   "uk": "Чи можна вже купити квиток?",
+   "en": "Can I buy a ticket yet?",
+   "pl": "Czy można już kupić bilet?"
+  },
+  "q2a": {
+   "ru": "Продажи ещё не открыты. Что входит в каждый тариф, объявим позже.",
+   "uk": "Продаж ще не відкрито. Що входить у кожен тариф, оголосимо пізніше.",
+   "en": "Tickets are not on sale yet. Details for each ticket tier will be announced later.",
+   "pl": "Sprzedaż jeszcze się nie rozpoczęła. Co wchodzi w skład każdego pakietu, ogłosimy później."
+  },
+  "q3": {
+   "ru": "Как предложить команду или партнёрство?",
+   "uk": "Як запропонувати команду або партнерство?",
+   "en": "How can I suggest a team or partnership?",
+   "pl": "Jak zgłosić zespół lub współpracę?"
+  },
+  "q3a": {
+   "ru": "Напишите в KLYMAZONE Academy. Укажите название команды или бренда и расскажите, что хотите представить на форуме.",
+   "uk": "Напишіть до KLYMAZONE Academy. Вкажіть назву команди чи бренду й розкажіть, що хочете представити на форумі.",
+   "en": "Message KLYMAZONE Academy with the name of your team or brand and tell us what you would like to present at the forum.",
+   "pl": "Napisz do KLYMAZONE Academy. Podaj nazwę zespołu lub marki i opowiedz, co chcesz zaprezentować na forum."
+  },
+  "pa_title": {
+   "ru": "Партнёры форума",
+   "uk": "Партнери форуму",
+   "en": "Forum partners",
+   "pl": "Partnerzy forum"
+  },
+  "pa_note": {
+   "ru": "Список партнёров опубликуем позже.",
+   "uk": "Список партнерів опублікуємо пізніше.",
+   "en": "Forum partners will be announced later.",
+   "pl": "Listę partnerów opublikujemy później."
+  },
+  "pa_cta": {
+   "ru": "Предложить партнёрство",
+   "uk": "Запропонувати партнерство",
+   "en": "Propose a partnership",
+   "pl": "Zaproponuj współpracę"
+  },
+  "c_eyebrow": {
+   "ru": "КОНТАКТЫ",
+   "uk": "КОНТАКТИ",
+   "en": "CONTACT",
+   "pl": "KONTAKT"
+  },
+  "c_title": {
+   "ru": "Связаться с организаторами",
+   "uk": "Зв’язатися з організаторами",
+   "en": "Contact the organizers",
+   "pl": "Skontaktuj się z organizatorami"
+  },
+  "c_note": {
+   "ru": "Вопросы об участии, выступлениях команд и партнёрстве.",
+   "uk": "Запитання про участь, виступи команд і партнерство.",
+   "en": "For questions about attending, presenting or partnering with us.",
+   "pl": "Pytania o udział, występy zespołów i współpracę."
+  },
+  "c_cta": {
+   "ru": "Написать в Instagram",
+   "uk": "Написати в Instagram",
+   "en": "Message us on Instagram",
+   "pl": "Napisz na Instagramie"
+  },
+  "f_city": {
+   "ru": "Варшава · 2027",
+   "uk": "Варшава · 2027",
+   "en": "Warsaw · 2027",
+   "pl": "Warszawa · 2027"
+  },
+  "f_vote": {
+   "ru": "Голосование зрителей",
+   "uk": "Голосування глядачів",
+   "en": "Audience vote",
+   "pl": "Głosowanie publiczności"
+  },
+  "f_rules": {
+   "ru": "Правила фотоконкурса",
+   "uk": "Правила фотоконкурсу",
+   "en": "Photo contest rules",
+   "pl": "Regulamin konkursu"
+  },
+  "f_up": {
+   "ru": "Наверх",
+   "uk": "Вгору",
+   "en": "Back to top",
+   "pl": "Do góry"
+  },
+  "back_home": {
+   "ru": "На главную",
+   "uk": "На головну",
+   "en": "Back to home",
+   "pl": "Na stronę główną"
+  },
+  "tp_eyebrow": {
+   "ru": "Билеты",
+   "uk": "Квитки",
+   "en": "Tickets",
+   "pl": "Bilety"
+  },
+  "tp_title": {
+   "ru": "Что входит в билет",
+   "uk": "Що входить у квиток",
+   "en": "What is included",
+   "pl": "Co wchodzi w skład biletu"
+  },
+  "tp_what": {
+   "ru": "Что входит",
+   "uk": "Що входить",
+   "en": "What is included",
+   "pl": "Co obejmuje"
+  },
+  "buy": {
+   "ru": "Купить билет",
+   "uk": "Купити квиток",
+   "en": "Buy ticket",
+   "pl": "Kup bilet"
+  },
+  "g1": {
+   "ru": "Программа и доступ",
+   "uk": "Програма та доступ",
+   "en": "Program and access",
+   "pl": "Program i dostęp"
+  },
+  "row1_0": {
+   "ru": "Образовательная программа",
+   "uk": "Освітня програма",
+   "en": "Educational program",
+   "pl": "Program edukacyjny"
+  },
+  "row1_1": {
+   "ru": "Выступления международных команд",
+   "uk": "Виступи міжнародних команд",
+   "en": "International team presentations",
+   "pl": "Występy zespołów międzynarodowych"
+  },
+  "row1_2": {
+   "ru": "GLOBAL COLORIST AWARDS",
+   "uk": "GLOBAL COLORIST AWARDS",
+   "en": "GLOBAL COLORIST AWARDS",
+   "pl": "GLOBAL COLORIST AWARDS"
+  },
+  "row1_3": {
+   "ru": "GLOBAL COLORIST PARTY",
+   "uk": "GLOBAL COLORIST PARTY",
+   "en": "GLOBAL COLORIST PARTY",
+   "pl": "GLOBAL COLORIST PARTY"
+  },
+  "row1_4": {
+   "ru": "Вопросы спикерам во время Q&A",
+   "uk": "Запитання спікерам під час Q&A",
+   "en": "Questions to speakers during Q&A",
+   "pl": "Pytania do prelegentów podczas Q&A"
+  },
+  "row1_5": {
+   "ru": "Фото с приглашёнными спикерами",
+   "uk": "Фото із запрошеними спікерами",
+   "en": "Photos with guest speakers",
+   "pl": "Zdjęcia z gośćmi-prelegentami"
+  },
+  "row1_6": {
+   "ru": "Выставка косметических брендов",
+   "uk": "Виставка косметичних брендів",
+   "en": "Cosmetic brands exhibition",
+   "pl": "Wystawa marek kosmetycznych"
+  },
+  "row1_7": {
+   "ru": "Общение и нетворкинг с брендами",
+   "uk": "Спілкування й нетворкінг із брендами",
+   "en": "Networking with brands",
+   "pl": "Networking z markami"
+  },
+  "g2": {
+   "ru": "Размещение и обслуживание",
+   "uk": "Розміщення та обслуговування",
+   "en": "Seating and service",
+   "pl": "Miejsca i obsługa"
+  },
+  "row2_0": {
+   "ru": "Сидячие места, второй этаж",
+   "uk": "Сидячі місця, другий поверх",
+   "en": "Seated places, second floor",
+   "pl": "Miejsca siedzące, drugie piętro"
+  },
+  "row2_1": {
+   "ru": "Удобные места, первый этаж",
+   "uk": "Зручні місця, перший поверх",
+   "en": "Comfortable places, first floor",
+   "pl": "Wygodne miejsca, pierwsze piętro"
+  },
+  "row2_2": {
+   "ru": "VIP-столики возле сцены",
+   "uk": "VIP-столики біля сцени",
+   "en": "VIP tables by the stage",
+   "pl": "Stoliki VIP przy scenie"
+  },
+  "row2_3": {
+   "ru": "Эксклюзивная BLACK-зона",
+   "uk": "Ексклюзивна BLACK-зона",
+   "en": "Exclusive BLACK zone",
+   "pl": "Ekskluzywna strefa BLACK"
+  },
+  "row2_4": {
+   "ru": "Отдельное обслуживание BLACK SERVICE",
+   "uk": "Окреме обслуговування BLACK SERVICE",
+   "en": "Separate BLACK SERVICE",
+   "pl": "Osobna obsługa BLACK SERVICE"
+  },
+  "g3": {
+   "ru": "Питание и подарки",
+   "uk": "Харчування та подарунки",
+   "en": "Food and gifts",
+   "pl": "Jedzenie i upominki"
+  },
+  "row3_0": {
+   "ru": "Кейтеринг",
+   "uk": "Кейтеринг",
+   "en": "Catering",
+   "pl": "Catering"
+  },
+  "row3_1": {
+   "ru": "Вода, кофе, чай, безалкогольные напитки",
+   "uk": "Вода, кава, чай, безалкогольні напої",
+   "en": "Water, coffee, tea, soft drinks",
+   "pl": "Woda, kawa, herbata, napoje bezalkoholowe"
+  },
+  "row3_2": {
+   "ru": "Фрукты и закуски на VIP-столах",
+   "uk": "Фрукти та закуски на VIP-столах",
+   "en": "Fruit and snacks at VIP tables",
+   "pl": "Owoce i przekąski przy stolikach VIP"
+  },
+  "row3_3": {
+   "ru": "4 алкогольных напитка (BLACK BAR)",
+   "uk": "4 алкогольні напої (BLACK BAR)",
+   "en": "4 alcoholic drinks (BLACK BAR)",
+   "pl": "4 napoje alkoholowe (BLACK BAR)"
+  },
+  "row3_4": {
+   "ru": "Подарки от партнёров",
+   "uk": "Подарунки від партнерів",
+   "en": "Partner gifts",
+   "pl": "Upominki od partnerów"
+  },
+  "row3_5": {
+   "ru": "Расширенный VIP-пакет подарков",
+   "uk": "Розширений VIP-пакет подарунків",
+   "en": "Extended VIP gift pack",
+   "pl": "Rozszerzony pakiet upominków VIP"
+  },
+  "row3_6": {
+   "ru": "Эксклюзивный BLACK GIFT BOX",
+   "uk": "Ексклюзивний BLACK GIFT BOX",
+   "en": "Exclusive BLACK GIFT BOX",
+   "pl": "Ekskluzywny BLACK GIFT BOX"
+  },
+  "g4": {
+   "ru": "Эксклюзивные возможности",
+   "uk": "Ексклюзивні можливості",
+   "en": "Exclusive perks",
+   "pl": "Ekskluzywne przywileje"
+  },
+  "row4_0": {
+   "ru": "Закрытая встреча со спикерами",
+   "uk": "Закрита зустріч зі спікерами",
+   "en": "Private meeting with speakers",
+   "pl": "Zamknięte spotkanie z prelegentami"
+  },
+  "row4_1": {
+   "ru": "SPEAKERS TABLE — стол со спикерами",
+   "uk": "SPEAKERS TABLE — стіл зі спікерами",
+   "en": "SPEAKERS TABLE — table with speakers",
+   "pl": "SPEAKERS TABLE — stolik z prelegentami"
+  },
+  "row4_2": {
+   "ru": "BLACK SESSION — отдельная встреча",
+   "uk": "BLACK SESSION — окрема зустріч",
+   "en": "BLACK SESSION — separate meeting",
+   "pl": "BLACK SESSION — osobne spotkanie"
+  },
+  "row4_3": {
+   "ru": "BACKSTAGE ACCESS — доступ за кулисы",
+   "uk": "BACKSTAGE ACCESS — доступ за лаштунки",
+   "en": "BACKSTAGE ACCESS",
+   "pl": "WSTĘP ZA KULISY (BACKSTAGE)"
+  },
+  "row4_4": {
+   "ru": "BLACK PORTRAIT — персональная фотосессия",
+   "uk": "BLACK PORTRAIT — персональна фотосесія",
+   "en": "BLACK PORTRAIT — personal photoshoot",
+   "pl": "BLACK PORTRAIT — osobna sesja zdjęciowa"
+  },
+  "back_awards": {
+   "ru": "Вернуться к фотоконкурсу",
+   "uk": "Повернутися до фотоконкурсу",
+   "en": "Back to the photo contest",
+   "pl": "Wróć do konkursu fotograficznego"
+  },
+  "ru_eyebrow": {
+   "ru": "Международный фотоконкурс колористов · Варшава",
+   "uk": "Міжнародний фотоконкурс колористів · Варшава",
+   "en": "International hair colorists’ photo contest · Warsaw",
+   "pl": "Międzynarodowy konkurs fotograficzny kolorystów · Warszawa"
+  },
+  "ru_notice": {
+   "ru": "Предварительные правила. Приём заявок пока закрыт. Тему, сроки и призы объявим перед стартом. Взнос за участие в PRO: 50 €.",
+   "uk": "Попередні правила. Прийом заявок поки закритий. Тему, терміни та призи оголосимо перед стартом. Внесок за участь у PRO: 50 €.",
+   "en": "Preliminary rules. Entries are closed for now. The theme, deadlines and prizes will be announced before the start. PRO entry fee: €50.",
+   "pl": "Regulamin wstępny. Przyjmowanie zgłoszeń jest na razie zamknięte. Temat, terminy i nagrody ogłosimy przed startem. Opłata za udział w kategorii PRO: 50 €."
+  },
+  "ru_h1": {
+   "ru": "Кто может участвовать",
+   "uk": "Хто може брати участь",
+   "en": "Who can take part",
+   "pl": "Kto może wziąć udział"
+  },
+  "ru_novice": {
+   "ru": "NOVICE",
+   "uk": "NOVICE",
+   "en": "NOVICE",
+   "pl": "NOVICE"
+  },
+  "ru_novice_d": {
+   "ru": "колористы со стажем до двух лет включительно. Участие бесплатное.",
+   "uk": "колористи зі стажем до двох років включно. Участь безкоштовна.",
+   "en": "hair colorists with up to two years of experience, inclusive. Free to enter.",
+   "pl": "koloryści ze stażem do dwóch lat włącznie. Udział bezpłatny."
+  },
+  "ru_pro": {
+   "ru": "PRO",
+   "uk": "PRO",
+   "en": "PRO",
+   "pl": "PRO"
+  },
+  "ru_pro_d": {
+   "ru": "колористы со стажем более двух лет. Участие платное: 50 €.",
+   "uk": "колористи зі стажем понад два роки. Участь платна: 50 €.",
+   "en": "hair colorists with more than two years of experience. Paid entry: €50.",
+   "pl": "koloryści ze stażem powyżej dwóch lat. Udział płatny: 50 €."
+  },
+  "ru_p1": {
+   "ru": "Стаж считаем на дату закрытия заявок. Каждый участник подаёт одну работу, которую выполнил самостоятельно за последние 12 месяцев. Можно представить работу из портфолио.",
+   "uk": "Стаж рахуємо на дату закриття заявок. Кожен учасник подає одну роботу, яку виконав самостійно за останні 12 місяців. Можна представити роботу з портфоліо.",
+   "en": "Experience is counted on the date entries close. Each participant submits one work they completed themselves in the last 12 months. A portfolio piece is allowed.",
+   "pl": "Staż liczymy na dzień zakończenia przyjmowania zgłoszeń. Każdy uczestnik zgłasza jedną pracę, którą wykonał samodzielnie w ciągu ostatnich 12 miesięcy. Praca z portfolio jest dozwolona."
+  },
+  "ru_h2": {
+   "ru": "Как подать работу",
+   "uk": "Як подати роботу",
+   "en": "How to submit your work",
+   "pl": "Jak zgłosić pracę"
+  },
+  "ru_s1a": {
+   "ru": "Опубликуйте финальный кадр в публичном посте Instagram. Вторым слайдом добавьте фирменную карточку конкурса, отметьте аккаунт форума и укажите",
+   "uk": "Опублікуйте фінальний кадр у публічному пості Instagram. Другим слайдом додайте фірмову картку конкурсу, позначте акаунт форуму та вкажіть",
+   "en": "Publish the final shot in a public Instagram post. Add the contest card as the second slide, tag the forum account and use",
+   "pl": "Opublikuj finalne zdjęcie w publicznym poście na Instagramie. Dodaj kartę konkursową jako drugi slajd, oznacz konto forum i użyj"
+  },
+  "ru_s1b": {
+   "ru": "Шаблон и отметку аккаунта разместим перед стартом.",
+   "uk": "Шаблон і позначку акаунта розмістимо перед стартом.",
+   "en": "The template and the account tag will be shared before the start.",
+   "pl": "Szablon i oznaczenie konta udostępnimy przed startem."
+  },
+  "ru_s2": {
+   "ru": "Заполните заявку на сайте и добавьте ссылку на пост. Загрузите три фото одной модели: до окрашивания, финальный портрет и дополнительный ракурс. Форматы JPEG, PNG или WebP, до 5 МБ на файл. Добавьте также своё фото.",
+   "uk": "Заповніть заявку на сайті й додайте посилання на пост. Завантажте три фото однієї моделі: до фарбування, фінальний портрет і додатковий ракурс. Формати JPEG, PNG або WebP, до 5 МБ на файл. Додайте також своє фото.",
+   "en": "Fill in the entry form on the site and add the post link. Upload three photos of one model: before coloring, the final portrait and an extra angle. JPEG, PNG or WebP, up to 5 MB each. Also add a photo of yourself.",
+   "pl": "Wypełnij formularz zgłoszeniowy na stronie i dodaj link do posta. Prześlij trzy zdjęcia jednej modelki lub modela: przed koloryzacją, końcowy portret i dodatkowy ujęcie. JPEG, PNG lub WebP, do 5 MB każde. Dodaj też własne zdjęcie."
+  },
+  "ru_s3": {
+   "ru": "Опишите исходную базу, задачу, технику и идею цвета. Объём до 500 знаков.",
+   "uk": "Опишіть вихідну базу, завдання, техніку та ідею кольору. Обсяг до 500 знаків.",
+   "en": "Describe the starting base, the task, the technique and the color idea. Up to 500 characters.",
+   "pl": "Opisz bazę wyjściową, zadanie, technikę i pomysł na kolor. Do 500 znaków."
+  },
+  "ru_s4": {
+   "ru": "Подтвердите авторство окрашивания, право предоставить фотографии и разрешение модели на их публикацию.",
+   "uk": "Підтвердьте авторство фарбування, право надати фотографії та дозвіл моделі на їх публікацію.",
+   "en": "Confirm that you did the coloring, that you may provide the photos and that the model allowed their publication.",
+   "pl": "Potwierdź, że koloryzację wykonałeś(-aś) samodzielnie, że możesz udostępnić zdjęcia i że modelka lub model zgodził(-a) się na ich publikację."
+  },
+  "ru_h3": {
+   "ru": "Требования к фото",
+   "uk": "Вимоги до фото",
+   "en": "Photo requirements",
+   "pl": "Wymagania dotyczące zdjęć"
+  },
+  "ru_p3": {
+   "ru": "Допускаются кадрирование и лёгкая коррекция экспозиции. Цвет, текстура и объём волос должны соответствовать результату съёмки. Генеративная дорисовка волос запрещена. У финалистов могут запросить исходные файлы.",
+   "uk": "Допускаються кадрування та легка корекція експозиції. Колір, текстура й об’єм волосся мають відповідати результату зйомки. Генеративне домальовування волосся заборонене. У фіналістів можуть запросити вихідні файли.",
+   "en": "Cropping and light exposure correction are allowed. Hair color, texture and volume must match the result of the shoot. Generative redrawing of hair is prohibited. Finalists may be asked for the original files.",
+   "pl": "Kadrowanie i korekta ekspozycji są dozwolone. Kolor, struktura i objętość włosów muszą odpowiadać efektowi z sesji. Generatywne przerysowywanie włosów jest zabronione. Od finalistów możemy poprosić o oryginalne pliki."
+  },
+  "ru_h4": {
+   "ru": "Как выбираем финалистов",
+   "uk": "Як обираємо фіналістів",
+   "en": "How finalists are chosen",
+   "pl": "Jak wybieramy finalistów"
+  },
+  "ru_p4": {
+   "ru": "Жюри получает работы под номерами: фото, категория и описание. Баллы распределяем так:",
+   "uk": "Журі отримує роботи під номерами: фото, категорія й опис. Бали розподіляємо так:",
+   "en": "The jury receives works under numbers: photo, category and description. Points are split like this:",
+   "pl": "Jury otrzymuje prace pod numerami: zdjęcie, kategoria i opis. Punkty rozdzielamy tak:"
+  },
+  "ru_c1": {
+   "ru": "Качество цвета и чистота оттенков",
+   "uk": "Якість кольору й чистота відтінків",
+   "en": "Color quality and clean shades",
+   "pl": "Jakość koloru i czystość odcieni"
+  },
+  "ru_c2": {
+   "ru": "Техника и её соответствие исходной базе",
+   "uk": "Техніка та її відповідність вихідній базі",
+   "en": "Technique and fit to the starting base",
+   "pl": "Technika i dopasowanie do bazy wyjściowej"
+  },
+  "ru_c3": {
+   "ru": "Авторская идея и цельность образа",
+   "uk": "Авторська ідея та цілісність образу",
+   "en": "Original idea and a coherent look",
+   "pl": "Autorski pomysł i spójność wizerunku"
+  },
+  "ru_c4": {
+   "ru": "Подача работы в кадре",
+   "uk": "Подача роботи в кадрі",
+   "en": "Presentation in the frame",
+   "pl": "Prezentacja pracy w kadrze"
+  },
+  "ru_p5": {
+   "ru": "По среднему баллу выбираем по пять финалистов в NOVICE и PRO. При равенстве баллов учитываем сначала качество цвета, затем технику. Жюри определяет победителя в каждой категории. Гости форума выбирают обладателя приза зрителей из работ финалистов.",
+   "uk": "За середнім балом обираємо по п’ять фіналістів у NOVICE та PRO. За рівності балів враховуємо спершу якість кольору, потім техніку. Журі визначає переможця в кожній категорії. Гості форуму обирають володаря призу глядачів із робіт фіналістів.",
+   "en": "By average score we pick five finalists in NOVICE and five in PRO. On equal scores, color quality counts first, then technique. The jury picks the winner in each category. Forum guests choose the audience prize winner from the finalists’ works.",
+   "pl": "Na podstawie średniej wyniku wybieramy po pięciu finalistów w NOVICE i PRO. Przy równej liczbie punktów liczy się najpierw jakość koloru, potem technika. Jury wybiera zwycięzcę w każdej kategorii. Goście forum wybierają zwycięzcę nagrody publiczności spośród prac finalistów."
+  },
+  "ru_form": {
+   "ru": "Посмотреть форму заявки",
+   "uk": "Переглянути форму заявки",
+   "en": "View the entry form",
+   "pl": "Zobacz formularz zgłoszeniowy"
+  }
+ },
+ "tiers": [
+  {
+   "id": "fan",
+   "name": "FAN ZONE",
+   "price": 100,
+   "desc": "t_fan"
+  },
+  {
+   "id": "business",
+   "name": "BUSINESS",
+   "price": 200,
+   "desc": "t_bus"
+  },
+  {
+   "id": "vip",
+   "name": "VIP",
+   "price": 500,
+   "desc": "t_vip"
+  },
+  {
+   "id": "black",
+   "name": "VIP BLACK",
+   "price": 1000,
+   "desc": "t_blk"
+  }
+ ],
+ "features": [
+  {
+   "key": "g1",
+   "group": true
+  },
+  {
+   "key": "row1_0",
+   "cols": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row1_1",
+   "cols": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row1_2",
+   "cols": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row1_3",
+   "cols": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row1_4",
+   "cols": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row1_5",
+   "cols": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row1_6",
+   "cols": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row1_7",
+   "cols": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "g2",
+   "group": true
+  },
+  {
+   "key": "row2_0",
+   "cols": [
+    true,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "key": "row2_1",
+   "cols": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "key": "row2_2",
+   "cols": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row2_3",
+   "cols": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "key": "row2_4",
+   "cols": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "key": "g3",
+   "group": true
+  },
+  {
+   "key": "row3_0",
+   "cols": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row3_1",
+   "cols": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row3_2",
+   "cols": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row3_3",
+   "cols": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "key": "row3_4",
+   "cols": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row3_5",
+   "cols": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row3_6",
+   "cols": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "key": "g4",
+   "group": true
+  },
+  {
+   "key": "row4_0",
+   "cols": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "row4_1",
+   "cols": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "key": "row4_2",
+   "cols": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "key": "row4_3",
+   "cols": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "key": "row4_4",
+   "cols": [
+    false,
+    false,
+    false,
+    true
+   ]
+  }
+ ],
+ "tickets_open": false,
+ "entries_open": false,
+ "voting_open": false,
+ "finalists": []
+}
