@@ -13,3 +13,7 @@
 - Секреты только на сервере, в `/opt/gc2027/.env`. В репозиторий их не добавлять.
 
 Тесты: `pip install -r requirements.txt pytest && python -m pytest`
+
+## Ключ Claude API
+
+Заменить ключ на сервере (от root), новый ключ сразу проверяется: `bash /opt/gc2027/app/deploy/set-key.sh`
