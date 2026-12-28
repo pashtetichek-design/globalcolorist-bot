@@ -9,7 +9,7 @@ from aiogram import Bot
 from aiogram.exceptions import TelegramAPIError
 from aiogram.types import User
 from aiogram.utils.web_app import safe_parse_webapp_init_data
-from aiohttp import web
+from aiohttp import ClientError, web
 
 from . import config
 from .ai import Assistant, Limit
@@ -80,6 +80,16 @@ class Api:
             text = T[lang]["limit"]
         return web.json_response({"a": text or T[lang]["ai_off"]})
 
+    async def photo(self, request):
+        try:
+            jpeg = await self.site.photo(request.match_info["id"])
+        except (ClientError, TimeoutError, ValueError) as e:
+            log.warning("photo: %s", e)
+            raise web.HTTPBadGateway()
+        if jpeg is None:
+            raise web.HTTPNotFound()
+        return web.Response(body=jpeg, content_type="image/jpeg", headers={"Cache-Control": "public, max-age=3600"})
+
     async def health(self, request):
         return web.json_response({"ok": True, "version": os.getenv("APP_VERSION", "dev"), "started": self.started,
                                   "site": self.site.error or self.site.synced_at or "pending", "ai": self.ai.last_error or "ok"})
@@ -110,6 +120,7 @@ def make_app(bot, db, site, ai):
     app.router.add_get("/", index)
     app.router.add_get("/api/content", api.content)
     app.router.add_get("/api/health", api.health)
+    app.router.add_get(r"/api/photo/{id:\d+}", api.photo)
     app.router.add_post("/api/me", api.me)
     app.router.add_post("/api/lead", api.lead)
     app.router.add_post("/api/ask", api.ask)

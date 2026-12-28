@@ -4,6 +4,7 @@ import html
 import json
 import logging
 import re
+import time
 from datetime import date
 
 import aiohttp
@@ -81,6 +82,22 @@ class Site:
         self.data = json.loads(SNAPSHOT.read_text(encoding="utf8"))
         self.synced_at = None
         self.error = ""
+        self.photos = {}  # finalist id -> (time, jpeg)
+
+    async def photo(self, fid):
+        """A finalist's photo (the site only shows it on its own pages), None if they are not a finalist."""
+        src = next((f["src"] for f in self.data["finalists"] if f["id"] == fid), None)
+        if not src:
+            return None
+        at, jpeg = self.photos.get(fid, (0, b""))
+        if time.time() - at > 3600:
+            async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=30)) as s, s.get(f"{config.SITE_URL}/{src}") as r:
+                r.raise_for_status()
+                if not r.content_type.startswith("image/"):
+                    raise ValueError(f"photo {fid}: {r.content_type}")
+                jpeg = await r.read()
+            self.photos[fid] = (time.time(), jpeg)
+        return jpeg
 
     async def refresh(self):
         async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=30)) as s:

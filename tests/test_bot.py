@@ -11,6 +11,7 @@ import aiosqlite
 import anthropic
 import httpx2
 import pytest
+from aiohttp import web
 from aiohttp.test_utils import TestClient, TestServer
 
 from bot import config, handlers
@@ -101,6 +102,28 @@ def test_ai_fallback_limit_and_history(tmp_path, monkeypatch):
         monkeypatch.setattr(config, "AI_PER_USER_DAY", 2)
         with pytest.raises(Limit):
             await x.ai.answer(7, "x", "ru")
+    run(tmp_path, f)
+
+
+def test_finalist_photo(tmp_path, monkeypatch):
+    hits = []
+
+    async def f(x):
+        async def pic(request):
+            hits.append(request.query_string)
+            return web.Response(body=b"jpeg", content_type="image/jpeg")
+
+        site = web.Application()
+        site.router.add_get("/api/photo.php", pic)
+        async with TestServer(site) as srv:
+            monkeypatch.setattr("bot.config.SITE_URL", str(srv.make_url("")).rstrip("/"))
+            x.ai.site.data = {**x.ai.site.data, "finalists": [{"id": "1", "src": "api/photo.php?id=1&w=900"}]}
+            for _ in range(2):
+                r = await x.http.get("/api/photo/1")
+                assert r.status == 200 and await r.read() == b"jpeg"
+            assert hits == ["id=1&w=900"]
+            assert (await x.http.get("/api/photo/2")).status == 404
+
     run(tmp_path, f)
 
 

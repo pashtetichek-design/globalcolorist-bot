@@ -81,7 +81,7 @@ const V = {
   awards() {
     const n = level === 'novice', on = has('awards');
     const main = D.entries_open ? `<button class="btn" data-url="awards-entry.html">${esc(t('apply'))}</button>` : `<button class="btn ${on ? 'done' : ''}" data-lead="awards" ${on ? 'disabled' : ''}>${esc(on ? t('awWaiting') : t('awWait'))}</button>`;
-    const works = D.voting_open ? `<h2>${esc(t('works'))}</h2><div class="works">${D.finalists.map(f => `<figure><img loading="lazy" src="${esc(D.site + '/' + f.src)}" alt=""><figcaption>${esc(f.cat)} №${f.num}${f.name ? ' · ' + esc(f.name) : ''}</figcaption></figure>`).join('')}</div><button class="btn" style="margin-top:12px" data-url="vote.html">${esc(t('vote'))}</button>` : '';
+    const works = D.voting_open ? `<h2>${esc(t('works'))}</h2><div class="works">${D.finalists.map(f => `<figure><img loading="lazy" src="/api/photo/${esc(f.id)}" alt=""><figcaption>${esc(f.cat)} №${f.num}${f.name ? ' · ' + esc(f.name) : ''}</figcaption></figure>`).join('')}</div><button class="btn" style="margin-top:12px" data-url="vote.html">${esc(t('vote'))}</button>` : '';
     return `<h1>${s('nav_awards')}</h1><p class="mut">Global Colorist Awards 2027</p><img class="photo" style="aspect-ratio:16/10" src="/img/awards.webp" alt="" width="1100" height="688">${works}
     <h2>${esc(t('which'))}</h2><div class="seg"><button data-level="novice" aria-pressed="${n}">${esc(t('under'))}</button><button data-level="pro" aria-pressed="${!n}">${esc(t('over'))}</button></div>
     <div class="card"><h3>${n ? 'NOVICE' : 'PRO'}</h3><p>${s(n ? 'a_free' : 'a_paid')}</p></div>
