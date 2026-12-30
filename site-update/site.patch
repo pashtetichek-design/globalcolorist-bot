@@ -1,0 +1,660 @@
+diff --git a/awards-entry.html b/awards-entry.html
+index 362805a..a31634b 100644
+--- a/awards-entry.html
++++ b/awards-entry.html
+@@ -9,7 +9,7 @@
+ <link rel="icon" type="image/svg+xml" href="materials/logo/2027/gc2027-horizontal-color.svg">
+ <link rel="preload" href="fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="preload" href="fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+-<link rel="stylesheet" href="style.css?v=20261203060116">
++<link rel="stylesheet" href="style.css?v=20261230190000">
+ <script>document.documentElement.classList.add('js')</script>
+ </head>
+ <body data-page="awards-entry">
+@@ -90,11 +90,11 @@
+ <div class="lightbox" id="lightbox" hidden><button class="lb-nav lb-prev" aria-label="prev">‹</button><img alt=""><button class="lb-nav lb-next" aria-label="next">›</button><div class="lb-count"></div></div>
+ <script src="vendor/motion.js"></script>
+ <script src="vendor/anime.umd.min.js"></script>
+-<script src="js/i18n.js?v=20261203060116"></script>
+-<script src="js/main.js?v=20261203060116"></script>
+-<script src="js/config.js?v=20261203060116"></script>
++<script src="js/i18n.js?v=20261230190000"></script>
++<script src="js/main.js?v=20261230190000"></script>
++<script src="js/config.js?v=20261230190000"></script>
+ <script src="https://js.stripe.com/dahlia/stripe.js"></script>
+-<script src="js/checkout.js?v=20261203060116"></script>
+-<script src="js/entry.js?v=20261203060116"></script>
++<script src="js/checkout.js?v=20261230190000"></script>
++<script src="js/entry.js?v=20261230190000"></script>
+ </body>
+ </html>
+diff --git a/awards-rules.html b/awards-rules.html
+index c9b6cfe..f57f1ae 100644
+--- a/awards-rules.html
++++ b/awards-rules.html
+@@ -9,7 +9,7 @@
+ <link rel="icon" type="image/svg+xml" href="materials/logo/2027/gc2027-horizontal-color.svg">
+ <link rel="preload" href="fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="preload" href="fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+-<link rel="stylesheet" href="style.css?v=20261203060116">
++<link rel="stylesheet" href="style.css?v=20261230190000">
+ <script>document.documentElement.classList.add('js')</script>
+ </head>
+ <body data-page="awards-rules">
+@@ -71,8 +71,8 @@
+ <div class="lightbox" id="lightbox" hidden><button class="lb-nav lb-prev" aria-label="prev">‹</button><img alt=""><button class="lb-nav lb-next" aria-label="next">›</button><div class="lb-count"></div></div>
+ <script src="vendor/motion.js"></script>
+ <script src="vendor/anime.umd.min.js"></script>
+-<script src="js/i18n.js?v=20261203060116"></script>
+-<script src="js/main.js?v=20261203060116"></script>
++<script src="js/i18n.js?v=20261230190000"></script>
++<script src="js/main.js?v=20261230190000"></script>
+ 
+ </body>
+ </html>
+diff --git a/index.html b/index.html
+index 6a7b245..ea5376f 100644
+--- a/index.html
++++ b/index.html
+@@ -9,7 +9,7 @@
+ <link rel="icon" type="image/svg+xml" href="materials/logo/2027/gc2027-horizontal-color.svg">
+ <link rel="preload" href="fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="preload" href="fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+-<link rel="stylesheet" href="style.css?v=20261203060948">
++<link rel="stylesheet" href="style.css?v=20261230190000">
+ <script>document.documentElement.classList.add('js')</script>
+ </head>
+ <body data-page="index">
+@@ -99,8 +99,9 @@
+   <div class="wrap">
+     <p class="eyebrow" data-reveal data-i18n="t_eyebrow">Билеты</p>
+     <h2 class="h2" data-reveal data-i18n="t_title">Выберите свой уровень</h2>
+-    <p class="note" data-reveal data-i18n="t_note">Продажи ещё не открыты. Что входит в каждый тариф, объявим позже.</p>
+-    <div class="tier-grid"><article class="tier tilt" style="--c1:#373b43" data-reveal><h3>FAN ZONE</h3><div class="price" data-price="100">100 €</div><p data-i18n="t_fan">Сидячие места на втором этаже</p></article><article class="tier tilt" style="--c1:#124c48" data-reveal><h3>BUSINESS</h3><div class="price" data-price="200">200 €</div><p data-i18n="t_bus">Места на первом этаже, кейтеринг и подарки</p></article><article class="tier tilt" style="--c1:#48215e" data-reveal><h3>VIP</h3><div class="price" data-price="500">500 €</div><p data-i18n="t_vip">Столики у сцены и закрытая встреча со спикерами</p></article><article class="tier tilt" style="--c1:#2a2212" data-reveal><h3>VIP BLACK</h3><div class="price" data-price="1000">1000 €</div><p data-i18n="t_blk">BLACK-зона, отдельное обслуживание и доступ за кулисы</p></article></div>
++    <p class="note" data-reveal data-i18n="t_note">Цены предварительные. Продажи ещё не открыты.</p>
++    <div class="tier-grid"><article class="tier tilt" style="--c1:#4d4420" data-reveal><h3>FAN ZONE</h3><div class="price" data-price="100">100 €</div><p data-i18n="t_fan">Места слева от бара, вся программа форума</p></article><article class="tier tilt" style="--c1:#3a2c66" data-reveal><h3>BUSINESS</h3><div class="price" data-price="180">180 €</div><p data-i18n="t_bus">Места на танцполе, фуршет, подарки и вечеринка</p></article><article class="tier tilt" style="--c1:#3c444e" data-reveal><h3>VIP</h3><div class="price" data-price="400">400 €</div><p data-i18n="t_vip">Диваны у сцены, горячий ужин и вечеринка</p></article></div>
++    <div class="party-box" data-reveal><h3>BEAUTY IN BLACK</h3><div class="extra"><span data-i18n="x_party">Отдельный вход на вечеринку без билета форума</span><b>50 €</b></div><div class="extra"><span data-i18n="x_party_fan">Вход на вечеринку для участников FAN ZONE</span><b>30 €</b></div></div>
+     <a class="btn btn-ghost" href="tickets.html"><span data-i18n="t_cmp">Сравнить билеты</span> ↗</a>
+   </div>
+ </section>
+@@ -182,7 +183,7 @@
+       <figure class="tilt" data-reveal><div class="frame"><img loading="lazy" src="img/kaif-party.jpg" alt="KAIF Events"></div></figure>
+       <figure class="tilt" data-reveal><div class="frame"><img loading="lazy" src="img/kaif-dance-floor.jpg" alt="KAIF Events"></div></figure>
+     </div>
+-    <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=KAIF%20Events%2C%20Kolejowa%2039%2C%20Warszawa"><span data-i18n="v_map">Открыть на карте</span> ↗</a>
++    <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=KAIF%20Events%2C%20Kolejowa%2039%2C%20Warszawa"><span data-i18n="v_map">Открыть на карте</span> ↗</a> <a class="btn btn-ghost" href="tickets.html#plan"><span data-i18n="pl_title">Схема зала</span> →</a>
+   </div>
+ </section>
+ <section class="sec" id="faq" data-accent="#aee8f0">
+@@ -190,7 +191,7 @@
+     <p class="eyebrow" data-reveal data-i18n="q_eyebrow">СПРАВКА</p>
+     <h2 class="h2" data-reveal data-i18n="q_title">Вопросы</h2>
+     <details data-reveal><summary><span data-i18n="q1">Когда и где пройдёт форум?</span></summary><p data-i18n="q1a">Форум пройдёт в Варшаве в четверг, 20 мая 2027 года. Планируемая площадка — клуб KAIF Events.</p></details>
+-    <details data-reveal><summary><span data-i18n="q2">Можно ли уже купить билет?</span></summary><p data-i18n="q2a">Продажи ещё не открыты. Что входит в каждый тариф, объявим позже.</p></details>
++    <details data-reveal><summary><span data-i18n="q2">Можно ли уже купить билет?</span></summary><p data-i18n="q2a">Цены предварительные. Продажи ещё не открыты.</p></details>
+     <details data-reveal><summary><span data-i18n="q3">Как предложить команду или партнёрство?</span></summary><p data-i18n="q3a">Напишите в KLYMAZONE Academy. Укажите название команды или бренда и расскажите, что хотите представить на форуме.</p></details>
+   </div>
+ </section>
+@@ -224,8 +225,8 @@
+ <div class="lightbox" id="lightbox" hidden><button class="lb-nav lb-prev" aria-label="prev">‹</button><img alt=""><button class="lb-nav lb-next" aria-label="next">›</button><div class="lb-count"></div></div>
+ <script src="vendor/motion.js"></script>
+ <script src="vendor/anime.umd.min.js"></script>
+-<script src="js/i18n.js?v=20261203060948"></script>
+-<script src="js/main.js?v=20261203060948"></script>
++<script src="js/i18n.js?v=20261230190000"></script>
++<script src="js/main.js?v=20261230190000"></script>
+ 
+ </body>
+ </html>
+diff --git a/js/i18n.js b/js/i18n.js
+index 00cc0f8..0647491 100644
+--- a/js/i18n.js
++++ b/js/i18n.js
+@@ -206,24 +206,19 @@ window.GC_I18N = {
+ "pl": "Poznaj koleżanki i kolegów, omów prace ze sceny i znajdź osoby do wspólnych projektów."
+ },
+ "t_fan": {
+-"uk": "Сидячі місця на другому поверсі",
+-"en": "Seats on the second floor",
+-"pl": "Miejsca siedzące na drugim piętrze"
++"uk": "Місця ліворуч від бару, вся програма форуму",
++"en": "Places left of the bar, the full forum program",
++"pl": "Miejsca na lewo od baru, cały program forum"
+ },
+ "t_bus": {
+-"uk": "Місця на першому поверсі, кейтеринг і подарунки",
+-"en": "First-floor seats, catering and gifts",
+-"pl": "Miejsca na pierwszym piętrze, catering i upominki"
++"uk": "Місця на танцполі, фуршет, подарунки та вечірка",
++"en": "Places on the dance floor, buffet, gifts and the party",
++"pl": "Miejsca na parkiecie, bufet, upominki i impreza"
+ },
+ "t_vip": {
+-"uk": "Столики біля сцени та закрита зустріч зі спікерами",
+-"en": "Tables by the stage and a private meeting with the speakers",
+-"pl": "Stoliki przy scenie i zamknięte spotkanie z prelegentami"
+-},
+-"t_blk": {
+-"uk": "BLACK-зона, окреме обслуговування й доступ за лаштунки",
+-"en": "BLACK zone, separate service and backstage access",
+-"pl": "Strefa BLACK, osobna obsługa i wstęp za kulisy"
++"uk": "Дивани біля сцени, гаряча вечеря та вечірка",
++"en": "Sofas by the stage, hot dinner and the party",
++"pl": "Sofy przy scenie, ciepła kolacja i impreza"
+ },
+ "t_eyebrow": {
+ "uk": "Квитки",
+@@ -236,9 +231,9 @@ window.GC_I18N = {
+ "pl": "Wybierz swój poziom"
+ },
+ "t_note": {
+-"uk": "Продаж ще не відкрито. Що входить у кожен тариф, оголосимо пізніше.",
+-"en": "Tickets are not on sale yet. Details for each ticket tier will be announced later.",
+-"pl": "Sprzedaż jeszcze się nie rozpoczęła. Co wchodzi w skład każdego pakietu, ogłosimy później."
++"uk": "Ціни попередні. Продаж ще не відкрито.",
++"en": "Prices are preliminary. Tickets are not on sale yet.",
++"pl": "Ceny są wstępne. Sprzedaż jeszcze się nie rozpoczęła."
+ },
+ "t_cmp": {
+ "uk": "Порівняти квитки",
+@@ -546,9 +541,9 @@ window.GC_I18N = {
+ "pl": "Czy można już kupić bilet?"
+ },
+ "q2a": {
+-"uk": "Продаж ще не відкрито. Що входить у кожен тариф, оголосимо пізніше.",
+-"en": "Tickets are not on sale yet. Details for each ticket tier will be announced later.",
+-"pl": "Sprzedaż jeszcze się nie rozpoczęła. Co wchodzi w skład każdego pakietu, ogłosimy później."
++"uk": "Ціни попередні. Продаж ще не відкрито.",
++"en": "Prices are preliminary. Tickets are not on sale yet.",
++"pl": "Ceny są wstępne. Sprzedaż jeszcze się nie rozpoczęła."
+ },
+ "q3": {
+ "uk": "Як запропонувати команду або партнерство?",
+@@ -645,151 +640,6 @@ window.GC_I18N = {
+ "en": "Buy ticket",
+ "pl": "Kup bilet"
+ },
+-"g1": {
+-"uk": "Програма та доступ",
+-"en": "Program and access",
+-"pl": "Program i dostęp"
+-},
+-"row1_0": {
+-"uk": "Освітня програма",
+-"en": "Educational program",
+-"pl": "Program edukacyjny"
+-},
+-"row1_1": {
+-"uk": "Виступи міжнародних команд",
+-"en": "International team presentations",
+-"pl": "Występy zespołów międzynarodowych"
+-},
+-"row1_2": {
+-"uk": "GLOBAL COLORIST AWARDS",
+-"en": "GLOBAL COLORIST AWARDS",
+-"pl": "GLOBAL COLORIST AWARDS"
+-},
+-"row1_3": {
+-"uk": "GLOBAL COLORIST PARTY",
+-"en": "GLOBAL COLORIST PARTY",
+-"pl": "GLOBAL COLORIST PARTY"
+-},
+-"row1_4": {
+-"uk": "Запитання спікерам під час Q&A",
+-"en": "Questions to speakers during Q&A",
+-"pl": "Pytania do prelegentów podczas Q&A"
+-},
+-"row1_5": {
+-"uk": "Фото із запрошеними спікерами",
+-"en": "Photos with guest speakers",
+-"pl": "Zdjęcia z gośćmi-prelegentami"
+-},
+-"row1_6": {
+-"uk": "Виставка косметичних брендів",
+-"en": "Cosmetic brands exhibition",
+-"pl": "Wystawa marek kosmetycznych"
+-},
+-"row1_7": {
+-"uk": "Спілкування й нетворкінг із брендами",
+-"en": "Networking with brands",
+-"pl": "Networking z markami"
+-},
+-"g2": {
+-"uk": "Розміщення та обслуговування",
+-"en": "Seating and service",
+-"pl": "Miejsca i obsługa"
+-},
+-"row2_0": {
+-"uk": "Сидячі місця, другий поверх",
+-"en": "Seated places, second floor",
+-"pl": "Miejsca siedzące, drugie piętro"
+-},
+-"row2_1": {
+-"uk": "Зручні місця, перший поверх",
+-"en": "Comfortable places, first floor",
+-"pl": "Wygodne miejsca, pierwsze piętro"
+-},
+-"row2_2": {
+-"uk": "VIP-столики біля сцени",
+-"en": "VIP tables by the stage",
+-"pl": "Stoliki VIP przy scenie"
+-},
+-"row2_3": {
+-"uk": "Ексклюзивна BLACK-зона",
+-"en": "Exclusive BLACK zone",
+-"pl": "Ekskluzywna strefa BLACK"
+-},
+-"row2_4": {
+-"uk": "Окреме обслуговування BLACK SERVICE",
+-"en": "Separate BLACK SERVICE",
+-"pl": "Osobna obsługa BLACK SERVICE"
+-},
+-"g3": {
+-"uk": "Харчування та подарунки",
+-"en": "Food and gifts",
+-"pl": "Jedzenie i upominki"
+-},
+-"row3_0": {
+-"uk": "Кейтеринг",
+-"en": "Catering",
+-"pl": "Catering"
+-},
+-"row3_1": {
+-"uk": "Вода, кава, чай, безалкогольні напої",
+-"en": "Water, coffee, tea, soft drinks",
+-"pl": "Woda, kawa, herbata, napoje bezalkoholowe"
+-},
+-"row3_2": {
+-"uk": "Фрукти та закуски на VIP-столах",
+-"en": "Fruit and snacks at VIP tables",
+-"pl": "Owoce i przekąski przy stolikach VIP"
+-},
+-"row3_3": {
+-"uk": "4 алкогольні напої (BLACK BAR)",
+-"en": "4 alcoholic drinks (BLACK BAR)",
+-"pl": "4 napoje alkoholowe (BLACK BAR)"
+-},
+-"row3_4": {
+-"uk": "Подарунки від партнерів",
+-"en": "Partner gifts",
+-"pl": "Upominki od partnerów"
+-},
+-"row3_5": {
+-"uk": "Розширений VIP-пакет подарунків",
+-"en": "Extended VIP gift pack",
+-"pl": "Rozszerzony pakiet upominków VIP"
+-},
+-"row3_6": {
+-"uk": "Ексклюзивний BLACK GIFT BOX",
+-"en": "Exclusive BLACK GIFT BOX",
+-"pl": "Ekskluzywny BLACK GIFT BOX"
+-},
+-"g4": {
+-"uk": "Ексклюзивні можливості",
+-"en": "Exclusive perks",
+-"pl": "Ekskluzywne przywileje"
+-},
+-"row4_0": {
+-"uk": "Закрита зустріч зі спікерами",
+-"en": "Private meeting with speakers",
+-"pl": "Zamknięte spotkanie z prelegentami"
+-},
+-"row4_1": {
+-"uk": "SPEAKERS TABLE — стіл зі спікерами",
+-"en": "SPEAKERS TABLE — table with speakers",
+-"pl": "SPEAKERS TABLE — stolik z prelegentami"
+-},
+-"row4_2": {
+-"uk": "BLACK SESSION — окрема зустріч",
+-"en": "BLACK SESSION — separate meeting",
+-"pl": "BLACK SESSION — osobne spotkanie"
+-},
+-"row4_3": {
+-"uk": "BACKSTAGE ACCESS — доступ за лаштунки",
+-"en": "BACKSTAGE ACCESS",
+-"pl": "WSTĘP ZA KULISY (BACKSTAGE)"
+-},
+-"row4_4": {
+-"uk": "BLACK PORTRAIT — персональна фотосесія",
+-"en": "BLACK PORTRAIT — personal photoshoot",
+-"pl": "BLACK PORTRAIT — osobna sesja zdjęciowa"
+-},
+ "t_rules": {
+ "uk": "Правила · GLOBAL COLORIST AWARDS 2027",
+ "en": "Rules · GLOBAL COLORIST AWARDS 2027",
+@@ -1159,5 +1009,175 @@ window.GC_I18N = {
+ "uk": "Надіслати оцінки",
+ "en": "Submit scores",
+ "pl": "Wyślij oceny"
++},
++"row_seat": {
++"uk": "Розташування місць",
++"en": "Seating",
++"pl": "Miejsca"
++},
++"row_main": {
++"uk": "GLOBAL COLORIST — основна програма, спікери",
++"en": "GLOBAL COLORIST — main program, speakers",
++"pl": "GLOBAL COLORIST — program główny, prelegenci"
++},
++"row_awards": {
++"uk": "GLOBAL COLORIST AWARDS — нагородження переможців",
++"en": "GLOBAL COLORIST AWARDS — awards ceremony",
++"pl": "GLOBAL COLORIST AWARDS — wręczenie nagród"
++},
++"row_masters": {
++"uk": "GLOBAL MASTERS — виступи міжнародних команд",
++"en": "GLOBAL MASTERS — international team shows",
++"pl": "GLOBAL MASTERS — występy zespołów międzynarodowych"
++},
++"row_party": {
++"uk": "BEAUTY IN BLACK — вечірка",
++"en": "BEAUTY IN BLACK — party",
++"pl": "BEAUTY IN BLACK — impreza"
++},
++"row_expo": {
++"uk": "EXPO ZONE: виставка брендів і нетворкінг",
++"en": "EXPO ZONE: brand exhibition and networking",
++"pl": "EXPO ZONE: wystawa marek i networking"
++},
++"row_qa": {
++"uk": "Запитання спікерам і спільні фото",
++"en": "Questions to speakers and group photos",
++"pl": "Pytania do prelegentów i wspólne zdjęcia"
++},
++"row_draw": {
++"uk": "Участь у розіграші подарунків від брендів",
++"en": "Entry in the brand gift draw",
++"pl": "Udział w losowaniu upominków od marek"
++},
++"row_food": {
++"uk": "Фуршет, вода, чай, кава та безалкогольні напої",
++"en": "Buffet, water, tea, coffee and soft drinks",
++"pl": "Bufet, woda, herbata, kawa i napoje bezalkoholowe"
++},
++"row_gifts": {
++"uk": "Подарунки",
++"en": "Gifts",
++"pl": "Upominki"
++},
++"row_photo": {
++"uk": "Фотозвіт форуму",
++"en": "Forum photo report",
++"pl": "Fotorelacja z forum"
++},
++"row_video": {
++"uk": "Відеозаписи виступів спікерів",
++"en": "Recordings of the talks",
++"pl": "Nagrania wystąpień prelegentów"
++},
++"row_queue": {
++"uk": "Пріоритетна реєстрація без черги",
++"en": "Priority check-in, no queue",
++"pl": "Rejestracja priorytetowa bez kolejki"
++},
++"row_dinner": {
++"uk": "Гаряча вечеря у VIP-зоні",
++"en": "Hot dinner in the VIP zone",
++"pl": "Ciepła kolacja w strefie VIP"
++},
++"seat_fan": {
++"uk": "Ліворуч від бару",
++"en": "Left of the bar",
++"pl": "Na lewo od baru"
++},
++"seat_bus": {
++"uk": "Танцпол",
++"en": "Dance floor",
++"pl": "Parkiet"
++},
++"seat_vip": {
++"uk": "Дивани біля сцени",
++"en": "Sofas by the stage",
++"pl": "Sofy przy scenie"
++},
++"gift_bus": {
++"uk": "Від партнерів",
++"en": "From partners",
++"pl": "Od partnerów"
++},
++"gift_vip": {
++"uk": "Розширені, від партнерів і спікерів",
++"en": "Extended, from partners and speakers",
++"pl": "Rozszerzone, od partnerów i prelegentów"
++},
++"x_dress": {
++"uk": "Офіційне афтепаті · дрес-код: чорний",
++"en": "Official afterparty · dress code: black",
++"pl": "Oficjalne afterparty · dress code: czerń"
++},
++"x_party": {
++"uk": "Окремий вхід на вечірку без квитка форуму",
++"en": "Party entry without a forum ticket",
++"pl": "Wstęp na imprezę bez biletu na forum"
++},
++"x_party_fan": {
++"uk": "Вхід на вечірку для учасників FAN ZONE",
++"en": "Party entry for FAN ZONE ticket holders",
++"pl": "Wstęp na imprezę dla uczestników FAN ZONE"
++},
++"x_incl": {
++"uk": "У квитки BUSINESS і VIP вечірка вже входить.",
++"en": "BUSINESS and VIP tickets already include the party.",
++"pl": "Bilety BUSINESS i VIP obejmują już imprezę."
++},
++"x_alc": {
++"uk": "Алкогольні напої не входять у вартість квитків і оплачуються окремо.",
++"en": "Alcoholic drinks are not included in ticket prices and are paid for separately.",
++"pl": "Napoje alkoholowe nie są wliczone w cenę biletów i są płatne osobno."
++},
++"x_sp": {
++"uk": "Спеціальні пропозиції",
++"en": "Special offers",
++"pl": "Oferty specjalne"
++},
++"x_sp_d": {
++"uk": "Приходьте з подругою, командою або колегами із салону краси. Подробиці в менеджера.",
++"en": "Come with a friend, your team or salon colleagues. Ask the manager for details.",
++"pl": "Przyjdź z przyjaciółką, zespołem lub koleżankami z salonu. Szczegóły u menedżera."
++},
++"x_inst": {
++"uk": "Квитки на виплат",
++"en": "Pay in instalments",
++"pl": "Bilety na raty"
++},
++"x_inst_d": {
++"uk": "Квиток можна оплатити частинами. Умови в менеджера.",
++"en": "You can pay for a ticket in parts. Ask the manager for terms.",
++"pl": "Za bilet można zapłacić w częściach. Warunki u menedżera."
++},
++"pl_title": {
++"uk": "Схема зали",
++"en": "Hall plan",
++"pl": "Plan sali"
++},
++"pl_note": {
++"uk": "Попередня схема зон, а не план розстановки місць.",
++"en": "A preliminary plan of the zones, not a seating chart.",
++"pl": "Wstępny plan stref, nie rozmieszczenie miejsc."
++},
++"pl_exit": {
++"uk": "ВИХІД",
++"en": "EXIT",
++"pl": "WYJŚCIE"
++},
++"pl_bar": {
++"uk": "БАР",
++"en": "BAR",
++"pl": "BAR"
++},
++"pl_dance": {
++"uk": "ТАНЦЮВАЛЬНА ЗАЛА",
++"en": "DANCE HALL",
++"pl": "SALA TANECZNA"
++},
++"pl_stage": {
++"uk": "СЦЕНА",
++"en": "STAGE",
++"pl": "SCENA"
+ }
+ };
+diff --git a/js/main.js b/js/main.js
+index 9b12fd8..d34cf4c 100644
+--- a/js/main.js
++++ b/js/main.js
+@@ -348,7 +348,7 @@
+       $$('#tierPick button').forEach(b => b.classList.toggle('on', +b.dataset.col === c));
+     };
+     $$('#tierPick button').forEach(b => b.addEventListener('click', () => setCol(+b.dataset.col)));
+-    setCol(4);
++    setCol(3);
+     $$('td[data-col],th[data-col]', tbl).forEach(c => {
+       c.addEventListener('pointerenter', () => $$('[data-col="' + c.dataset.col + '"]', tbl).forEach(x => x.classList.add('hl')));
+       c.addEventListener('pointerleave', () => $$('.hl', tbl).forEach(x => x.classList.remove('hl')));
+diff --git a/js/tickets-buy.js b/js/tickets-buy.js
+index e0e690b..8a2cea9 100644
+--- a/js/tickets-buy.js
++++ b/js/tickets-buy.js
+@@ -3,7 +3,7 @@
+   if (!(window.GC_CONFIG && window.GC_CONFIG.TICKETS_OPEN)) return;
+   let lang = 'ru'; try { lang = localStorage.getItem('global-colorist-language') || 'ru'; } catch (e) {}
+   const label = { ru: 'Купить', uk: 'Купити', en: 'Buy' }[lang] || 'Купить';
+-  const map = { 'FAN ZONE': 'fan', 'BUSINESS': 'business', 'VIP': 'vip', 'VIP BLACK': 'black' };
++  const map = { 'FAN ZONE': 'fan', 'BUSINESS': 'business', 'VIP': 'vip' };
+   document.querySelectorAll('.tier').forEach(t => {
+     const k = map[(t.querySelector('h3') || {}).textContent];
+     if (!k) return;
+@@ -13,11 +13,11 @@
+   });
+   const pick = document.getElementById('tierPick');
+   if (pick) {
+-    const cols = ['fan', 'business', 'vip', 'black'];
++    const cols = ['fan', 'business', 'vip'];
+     const a = document.createElement('a');
+     a.className = 'btn btn-solid'; a.style.marginTop = '18px'; a.textContent = label + ' →';
+     pick.after(a);
+-    const upd = () => { const on = pick.querySelector('button.on'); a.href = 'checkout.html?tier=' + (cols[(on ? +on.dataset.col : 4) - 1]); };
++    const upd = () => { const on = pick.querySelector('button.on'); a.href = 'checkout.html?tier=' + (cols[(on ? +on.dataset.col : 3) - 1]); };
+     pick.addEventListener('click', () => setTimeout(upd, 0)); upd();
+   }
+ })();
+diff --git a/style.css b/style.css
+index 1a68038..e59d079 100644
+--- a/style.css
++++ b/style.css
+@@ -440,3 +440,34 @@ tr.grp td{background:rgba(255,255,255,.04);font-weight:800;letter-spacing:.08em;
+ 
+ #awards .cta{display:flex;flex-wrap:wrap;gap:12px}
+ #awards .cta .btn{flex:1 1 240px;justify-content:center;text-align:center;margin:0}
++
++/* tickets 2027-05: party, offers, hall plan */
++.plan{display:block;width:100%;height:auto;font-family:Onest,system-ui,sans-serif}
++.plan path{fill:none}.plan .w{stroke:#dfe6ee;stroke-width:1.8;stroke-linejoin:round}
++.plan .r{stroke:#8fa3b8;stroke-width:1.6;stroke-dasharray:9 9}.plan .a path{stroke:#dfe6ee;stroke-width:2}
++.plan .fx{fill:#fff;stroke:#fff}.plan .el{stroke:#f0803c;stroke-width:2}
++.plan .ex{stroke:#2fbf62;stroke-width:3}
++.plan text{fill:#f0f3f6;font-size:16px;font-weight:700;text-anchor:middle;paint-order:stroke;stroke:#0a1420;stroke-width:5px;stroke-linejoin:round}
++.plan .xt{font-size:14px;stroke:none;fill:#fff}
++.plan .z{stroke-width:1.5}.plan .z-fan{fill:#f2cf5b55;stroke:#f2cf5b}.plan .z-bus{fill:#a98bf566;stroke:#b79cff}.plan .z-vip{fill:#f0f3f688;stroke:#fff}
++.plan .l{font-size:16px;font-weight:800}.plan .l-fan{font-size:21px;fill:#f7da75}.plan .l-bus{fill:#cdbaff}
++.tc-fan{--tc:#f2cf5b}.tc-business{--tc:#b79cff}.tc-vip{--tc:#f0f3f6}
++.cmp thead .tc-fan,.cmp thead .tc-business,.cmp thead .tc-vip{color:var(--tc)}
++.cmp thead th small{font-size:22px;color:inherit;margin-top:4px}
++.yes.txt{color:var(--ink);font-weight:600}
++.party-box{margin:28px 0;padding:24px;border:1px solid var(--line);border-radius:18px;background:rgba(20,24,30,.85)}
++.party-box h2,.party-box h3{font-family:var(--display);font-size:20px;letter-spacing:.04em}
++.extra{display:flex;align-items:center;gap:8px 18px;padding:14px 0;border-bottom:1px solid var(--line)}
++.extra>span{flex:1}.extra>b{font-family:var(--display);font-size:22px;white-space:nowrap}.extra .btn-sm{margin-top:0}
++.party-box>p{margin-top:12px}
++.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
++.offers article{padding:20px 24px;border:1px solid var(--line);border-radius:18px;background:rgba(20,24,30,.85)}
++.offers p{color:var(--muted);margin-top:6px}
++.mgr{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:18px 0 0}.mgr .btn-sm{margin-top:0}
++.plan-sec{display:grid;grid-template-columns:1fr minmax(0,480px);gap:28px 48px;margin-top:72px;scroll-margin-top:96px}
++.plan-sec>div:first-child{position:sticky;top:110px;align-self:start}
++.plan-box{padding:10px;border:1px solid var(--line);border-radius:18px;background:#0a1420}
++.legend{list-style:none;display:grid;gap:12px;margin-top:22px}
++.legend li{display:flex;gap:10px;align-items:center}.legend li::before{content:"";width:16px;height:16px;border-radius:4px;background:var(--tc)}
++@media (max-width:980px){.plan-sec{grid-template-columns:1fr}.plan-sec>div:first-child{position:static}}
++@media (max-width:640px){.extra{flex-wrap:wrap}.extra>span{flex:1 1 60%}.extra .btn-sm{flex-basis:100%;text-align:center;justify-content:center}}
+diff --git a/tickets.html b/tickets.html
+index bbdef93..14e0005 100644
+--- a/tickets.html
++++ b/tickets.html
+@@ -9,7 +9,7 @@
+ <link rel="icon" type="image/svg+xml" href="materials/logo/2027/gc2027-horizontal-color.svg">
+ <link rel="preload" href="fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="preload" href="fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+-<link rel="stylesheet" href="style.css?v=20261203060116">
++<link rel="stylesheet" href="style.css?v=20261230190000">
+ <script>document.documentElement.classList.add('js')</script>
+ </head>
+ <body data-page="tickets">
+@@ -35,13 +35,21 @@
+     <a class="back" href="index.html#tickets">← <span data-i18n="back_home">На главную</span></a>
+     <p class="eyebrow" data-i18n="tp_eyebrow">Билеты</p>
+     <h1 class="h1" data-i18n="tp_title">Что входит в билет</h1>
+-    <p class="note" data-i18n="t_note">Продажи ещё не открыты. Что входит в каждый тариф, объявим позже.</p>
++    <p class="note" data-i18n="t_note">Цены предварительные. Продажи ещё не открыты.</p>
+   </div>
+ </section>
+ <section class="sec" data-accent="#ff3fa4"><div class="wrap">
+-<div class="tier-pick" id="tierPick" role="group" aria-label="Ticket">
+-<button data-col="1" class=""><b>FAN ZONE</b><span>100 €</span></button><button data-col="2" class=""><b>BUSINESS</b><span>200 €</span></button><button data-col="3" class=""><b>VIP</b><span>500 €</span></button><button data-col="4" class="on"><b>VIP BLACK</b><span>1000 €</span></button></div>
+-<div class="cmp-scroll"><table class="cmp" id="cmpTable"><thead><tr><th><span data-i18n="tp_what">Что входит</span></th><th data-col="1">FAN ZONE<small>100 €</small><a class="btn btn-solid btn-sm" href="checkout.html?tier=fan"><span data-i18n="buy">Купить билет</span></a></th><th data-col="2">BUSINESS<small>200 €</small><a class="btn btn-solid btn-sm" href="checkout.html?tier=business"><span data-i18n="buy">Купить билет</span></a></th><th data-col="3">VIP<small>500 €</small><a class="btn btn-solid btn-sm" href="checkout.html?tier=vip"><span data-i18n="buy">Купить билет</span></a></th><th data-col="4">VIP BLACK<small>1000 €</small><a class="btn btn-solid btn-sm" href="checkout.html?tier=black"><span data-i18n="buy">Купить билет</span></a></th></tr></thead><tbody><tr class="grp"><td colspan="5"><span data-i18n="g1">Программа и доступ</span></td></tr><tr><td><span data-i18n="row1_0">Образовательная программа</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row1_1">Выступления международных команд</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row1_2">GLOBAL COLORIST AWARDS</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row1_3">GLOBAL COLORIST PARTY</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row1_4">Вопросы спикерам во время Q&A</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row1_5">Фото с приглашёнными спикерами</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row1_6">Выставка косметических брендов</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row1_7">Общение и нетворкинг с брендами</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr class="grp"><td colspan="5"><span data-i18n="g2">Размещение и обслуживание</span></td></tr><tr><td><span data-i18n="row2_0">Сидячие места, второй этаж</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="no">—</td><td data-col="3" class="no">—</td><td data-col="4" class="no">—</td></tr><tr><td><span data-i18n="row2_1">Удобные места, первый этаж</span></td><td data-col="1" class="no">—</td><td data-col="2" class="yes">✓</td><td data-col="3" class="no">—</td><td data-col="4" class="no">—</td></tr><tr><td><span data-i18n="row2_2">VIP-столики возле сцены</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row2_3">Эксклюзивная BLACK-зона</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="no">—</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row2_4">Отдельное обслуживание BLACK SERVICE</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="no">—</td><td data-col="4" class="yes">✓</td></tr><tr class="grp"><td colspan="5"><span data-i18n="g3">Питание и подарки</span></td></tr><tr><td><span data-i18n="row3_0">Кейтеринг</span></td><td data-col="1" class="no">—</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row3_1">Вода, кофе, чай, безалкогольные напитки</span></td><td data-col="1" class="no">—</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row3_2">Фрукты и закуски на VIP-столах</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row3_3">4 алкогольных напитка (BLACK BAR)</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="no">—</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row3_4">Подарки от партнёров</span></td><td data-col="1" class="no">—</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row3_5">Расширенный VIP-пакет подарков</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row3_6">Эксклюзивный BLACK GIFT BOX</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="no">—</td><td data-col="4" class="yes">✓</td></tr><tr class="grp"><td colspan="5"><span data-i18n="g4">Эксклюзивные возможности</span></td></tr><tr><td><span data-i18n="row4_0">Закрытая встреча со спикерами</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="yes">✓</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row4_1">SPEAKERS TABLE — стол со спикерами</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="no">—</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row4_2">BLACK SESSION — отдельная встреча</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="no">—</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row4_3">BACKSTAGE ACCESS — доступ за кулисы</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="no">—</td><td data-col="4" class="yes">✓</td></tr><tr><td><span data-i18n="row4_4">BLACK PORTRAIT — персональная фотосессия</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="no">—</td><td data-col="4" class="yes">✓</td></tr></tbody><tfoot><tr><td></td><td data-col="1"><a class="btn btn-solid btn-sm" href="checkout.html?tier=fan"><span data-i18n="buy">Купить билет</span></a></td><td data-col="2"><a class="btn btn-solid btn-sm" href="checkout.html?tier=business"><span data-i18n="buy">Купить билет</span></a></td><td data-col="3"><a class="btn btn-solid btn-sm" href="checkout.html?tier=vip"><span data-i18n="buy">Купить билет</span></a></td><td data-col="4"><a class="btn btn-solid btn-sm" href="checkout.html?tier=black"><span data-i18n="buy">Купить билет</span></a></td></tr></tfoot></table></div></div></section>
++<div class="tier-pick" id="tierPick" role="group" aria-label="Ticket"><button data-col="1" class=""><b>FAN ZONE</b><span>100 €</span></button><button data-col="2" class=""><b>BUSINESS</b><span>180 €</span></button><button data-col="3" class="on"><b>VIP</b><span>400 €</span></button></div>
++<div class="cmp-scroll"><table class="cmp" id="cmpTable"><thead><tr><th><span data-i18n="tp_what">Что входит</span></th><th data-col="1" class="tc-fan">FAN ZONE<small>100 €</small><a class="btn btn-solid btn-sm" href="checkout.html?tier=fan"><span data-i18n="buy">Купить билет</span></a></th><th data-col="2" class="tc-business">BUSINESS<small>180 €</small><a class="btn btn-solid btn-sm" href="checkout.html?tier=business"><span data-i18n="buy">Купить билет</span></a></th><th data-col="3" class="tc-vip">VIP<small>400 €</small><a class="btn btn-solid btn-sm" href="checkout.html?tier=vip"><span data-i18n="buy">Купить билет</span></a></th></tr></thead><tbody><tr><td><span data-i18n="row_seat">Расположение мест</span></td><td data-col="1" class="yes txt"><span data-i18n="seat_fan">Слева от бара</span></td><td data-col="2" class="yes txt"><span data-i18n="seat_bus">Танцпол</span></td><td data-col="3" class="yes txt"><span data-i18n="seat_vip">Диваны у сцены</span></td></tr><tr><td><span data-i18n="row_main">GLOBAL COLORIST — основная программа, спикеры</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td></tr><tr><td><span data-i18n="row_awards">GLOBAL COLORIST AWARDS — награждение победителей</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td></tr><tr><td><span data-i18n="row_masters">GLOBAL MASTERS — выступления международных команд</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td></tr><tr><td><span data-i18n="row_party">BEAUTY IN BLACK — вечеринка</span></td><td data-col="1" class="no">—</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td></tr><tr><td><span data-i18n="row_expo">EXPO ZONE: выставка брендов и нетворкинг</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td></tr><tr><td><span data-i18n="row_qa">Вопросы спикерам и общие фотографии</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td></tr><tr><td><span data-i18n="row_draw">Участие в розыгрыше подарков от брендов</span></td><td data-col="1" class="yes">✓</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td></tr><tr><td><span data-i18n="row_food">Фуршет, вода, чай, кофе и безалкогольные напитки</span></td><td data-col="1" class="no">—</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td></tr><tr><td><span data-i18n="row_gifts">Подарки</span></td><td data-col="1" class="no">—</td><td data-col="2" class="yes txt"><span data-i18n="gift_bus">От партнёров</span></td><td data-col="3" class="yes txt"><span data-i18n="gift_vip">Расширенные, от партнёров и спикеров</span></td></tr><tr><td><span data-i18n="row_photo">Фотоотчёт форума</span></td><td data-col="1" class="no">—</td><td data-col="2" class="yes">✓</td><td data-col="3" class="yes">✓</td></tr><tr><td><span data-i18n="row_video">Видеозаписи выступлений спикеров</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="yes">✓</td></tr><tr><td><span data-i18n="row_queue">Приоритетная регистрация без очереди</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="yes">✓</td></tr><tr><td><span data-i18n="row_dinner">Горячий ужин в VIP-зоне</span></td><td data-col="1" class="no">—</td><td data-col="2" class="no">—</td><td data-col="3" class="yes">✓</td></tr></tbody><tfoot><tr><td></td><td data-col="1"><a class="btn btn-solid btn-sm" href="checkout.html?tier=fan"><span data-i18n="buy">Купить билет</span></a></td><td data-col="2"><a class="btn btn-solid btn-sm" href="checkout.html?tier=business"><span data-i18n="buy">Купить билет</span></a></td><td data-col="3"><a class="btn btn-solid btn-sm" href="checkout.html?tier=vip"><span data-i18n="buy">Купить билет</span></a></td></tr></tfoot></table></div>
++<article class="party-box" id="party"><h2>BEAUTY IN BLACK</h2><p class="note"><span data-i18n="x_dress">Официальное афтепати · дресс-код: чёрный</span></p>
++<div class="extra" data-extra="party" data-price="50"><span data-i18n="x_party">Отдельный вход на вечеринку без билета форума</span><b>50 €</b><a class="btn btn-solid btn-sm" href="checkout.html?tier=party"><span data-i18n="buy">Купить билет</span></a></div>
++<div class="extra" data-extra="party_fan" data-price="30"><span data-i18n="x_party_fan">Вход на вечеринку для участников FAN ZONE</span><b>30 €</b><a class="btn btn-solid btn-sm" href="checkout.html?tier=party_fan"><span data-i18n="buy">Купить билет</span></a></div>
++<p><span data-i18n="x_incl">В билеты BUSINESS и VIP вечеринка уже включена.</span></p><p class="note"><span data-i18n="x_alc">Алкогольные напитки не входят в стоимость билетов и оплачиваются отдельно.</span></p></article>
++<div class="offers"><article><h3><span data-i18n="x_sp">Специальные предложения</span></h3><p><span data-i18n="x_sp_d">Приходите с подругой, командой или коллегами из салона красоты. Подробности у менеджера.</span></p></article><article><h3><span data-i18n="x_inst">Билеты в рассрочку</span></h3><p><span data-i18n="x_inst_d">Билет можно оплатить частями. Условия у менеджера.</span></p></article></div>
++<p class="mgr"><a class="link" href="tel:+380977676667">+380 97 767 66 67</a> <a class="btn btn-ghost btn-sm" href="https://wa.me/380977676667">WhatsApp ↗</a></p>
++<div class="plan-sec" id="plan"><div><h2 class="h2"><span data-i18n="pl_title">Схема зала</span></h2><p class="note">KAIF Events · <span data-i18n="pl_note">Предварительная схема зон, а не план расстановки мест.</span></p><ul class="legend"><li class="tc-fan"><b>FAN ZONE</b> <span data-i18n="seat_fan">Слева от бара</span></li><li class="tc-business"><b>BUSINESS</b> <span data-i18n="seat_bus">Танцпол</span></li><li class="tc-vip"><b>VIP</b> <span data-i18n="seat_vip">Диваны у сцены</span></li></ul></div>
++<div class="plan-box"><svg class="plan" viewBox="0 18 500 1154" role="img" aria-label="KAIF Events: FAN ZONE, BUSINESS, VIP"><rect class="z z-fan" x="134" y="340" width="130" height="214" rx="7"/><rect class="z z-bus" x="96" y="752" width="88" height="246" rx="7"/><rect class="z z-bus" x="216" y="752" width="88" height="246" rx="7"/><rect class="z z-vip" x="96" y="1004" width="88" height="36" rx="7"/><rect class="z z-vip" x="216" y="1004" width="88" height="36" rx="7"/><path class="w" d="M0 105.0L358 54.9V48L500 30M0 119.0L27 115.2V160H40L41 113.2L361 68.0V130M500 42L370 59V119H391V126H371V130H342A19 19 0 0 0 361 149H371V158H406V117H438V113H412M55 97.3V111.2M93 92.0V105.9M55 104.2L93 99.0M214 75.0V88.8M252 69.7V83.4M214 81.9L252 76.6M305 62.3V75.9M343 57.0V70.5M305 69.1L343 63.8M40 161H10A18 18 0 0 0 27 179H40V189H75V198H38V304H75V312H38V556H0M27 179V549H0M0 218H27M0 235H27M0 251H27M0 268H27M0 285H27M0 302H27M0 318H27M0 335H27M0 352H27M0 368H27M0 442H27M0 638H26V611H38V1144H363V1064H347M0 645H26V670H0M0 676H26V698H0M0 704H26V733H0M0 742H25V1159H500M25 772H37M25 810H37M31 772V810M25 878H37M25 916H37M31 878V916M25 981H37M25 1019H37M31 981V1019M25 1081H37M25 1119H37M31 1081V1119M120 187V157H280V187M120 197V230H280V197M106 187H296V197H106ZM98 304H134V312H98ZM155 304H191V312H155ZM212 304H248V312H212ZM268 304H304V312H268ZM429 51V97A17 17 0 0 0 412 113M434 50V97H429M361 149V183H331V192H352V215H361V221M371 182V163H411V153H500M371 182H403V196H413V214H372V221H343A18 18 0 0 0 361 240H367V299H403V238M361 240V299H330V307H350V321H380V307H460L470 297V213H500M384 214A22 22 0 0 0 406 238H434V243H419V297H455L461 291V213H434V195H500M500 69H470A17 17 0 0 1 453 50M500 90H470A17 17 0 0 1 453 71M500 111H470A17 17 0 0 1 453 92M500 132H470A17 17 0 0 1 453 113M500 153H470A17 17 0 0 1 453 134M500 174H470A17 17 0 0 1 453 155M500 213V357M475 376H500V409H475ZM481 376V409M487 376V409M493 376V409M499 409V502M499 574V877H372V634M363 634V943H310V740H238L216 798Q210 813 199 813Q188 813 182 798L155 740H89V1048H406A20 17 0 0 0 426 1064V1047H434V1143H497V1050H500M38 636H372M499 988V886H372V963H340M126 417V331H278V417M349 405H372V428H349ZM298 484H432V569H298ZM270 1048V1081H347V1048M270 1056H347M270 1064H347M270 1073H347M370 1048V1144H417M467 1143V1159M434 1106H417A14 20 0 0 0 403 1126H417M417 1129A14 15 0 0 0 403 1144V1159"/><path class="r" d="M89 545V142L310 110V235M28 171H86M438 142H314M434 228H314M298 341V460H271V577H115M199 1018V580M460 335V523L500 543"/><g class="a"><path d="M-6 6L0-1L6 6" transform="translate(89 142) rotate(0)"/><path d="M-6 6L0-1L6 6" transform="translate(310 110) rotate(0)"/><path d="M-6 6L0-1L6 6" transform="translate(86 171) rotate(90)"/><path d="M-6 6L0-1L6 6" transform="translate(314 142) rotate(-90)"/><path d="M-6 6L0-1L6 6" transform="translate(314 228) rotate(-90)"/><path d="M-6 6L0-1L6 6" transform="translate(89 424) rotate(180)"/><path d="M-6 6L0-1L6 6" transform="translate(298 432) rotate(180)"/><path d="M-6 6L0-1L6 6" transform="translate(271 508) rotate(180)"/><path d="M-6 6L0-1L6 6" transform="translate(166 577) rotate(-90)"/><path d="M-6 6L0-1L6 6" transform="translate(199 738) rotate(0)"/><path d="M-6 6L0-1L6 6" transform="translate(199 892) rotate(0)"/><path d="M-6 6L0-1L6 6" transform="translate(460 452) rotate(180)"/></g><path class="w" d="M63 534H88V551H63Z"/><path class="el" d="M63 551L88 534"/><g transform="translate(40 277)"><rect width="25" height="26" fill="#d92d2d"/><path d="M10 22V11q0-3 3-3t3 3v11zM12 8V5h4M12 5l-4 2" class="fx"/></g><g transform="translate(40 505)"><rect width="25" height="26" fill="#d92d2d"/><path d="M10 22V11q0-3 3-3t3 3v11zM12 8V5h4M12 5l-4 2" class="fx"/></g><g transform="translate(40 642)"><rect width="25" height="26" fill="#d92d2d"/><path d="M10 22V11q0-3 3-3t3 3v11zM12 8V5h4M12 5l-4 2" class="fx"/></g><g transform="translate(324 945)"><rect width="25" height="26" fill="#d92d2d"/><path d="M10 22V11q0-3 3-3t3 3v11zM12 8V5h4M12 5l-4 2" class="fx"/></g><g transform="translate(160 85) rotate(-8)"><path d="M0-17V-29M-6-24L0-31L6-24M0 17V29M-6 24L0 31L6 24" class="ex"/><rect x="-33" y="-16" width="66" height="32" rx="2" fill="#17913f" stroke="#fff"/><text x="0" y="5" class="xt" data-i18n="pl_exit">ВЫХОД</text></g><g transform="translate(56 583) rotate(-90)"><path d="M0-17V-29M-6-24L0-31L6-24M0 17V29M-6 24L0 31L6 24" class="ex"/><rect x="-33" y="-16" width="66" height="32" rx="2" fill="#17913f" stroke="#fff"/><text x="0" y="5" class="xt" data-i18n="pl_exit">ВЫХОД</text></g><text x="199" y="454" class="l l-fan">FAN ZONE</text><text x="140" y="880" class="l l-bus">BUSINESS</text><text x="260" y="880" class="l l-bus">BUSINESS</text><text x="140" y="1028" class="l">VIP</text><text x="260" y="1028" class="l">VIP</text><text x="365" y="532" data-i18n="pl_bar">БАР</text><text x="199" y="715" data-i18n="pl_dance">ТАНЦЕВАЛЬНЫЙ ЗАЛ</text><text x="160" y="1102" data-i18n="pl_stage">СЦЕНА</text><text x="402" y="1090">WC</text><text x="436" y="137">WC</text></svg></div></div>
++</div></section>
+ </main>
+ <footer class="foot">
+   <a class="logo logo-foot" href="index.html" aria-label="GLOBAL COLORIST 2027"><img class="logo-img" src="materials/logo/2027/gc2027-horizontal-color.svg" alt="GLOBAL COLORIST 2027" width="2147" height="400"></a>
+@@ -52,8 +60,8 @@
+ <div class="lightbox" id="lightbox" hidden><button class="lb-nav lb-prev" aria-label="prev">‹</button><img alt=""><button class="lb-nav lb-next" aria-label="next">›</button><div class="lb-count"></div></div>
+ <script src="vendor/motion.js"></script>
+ <script src="vendor/anime.umd.min.js"></script>
+-<script src="js/i18n.js?v=20261203060116"></script>
+-<script src="js/main.js?v=20261203060116"></script>
++<script src="js/i18n.js?v=20261230190000"></script>
++<script src="js/main.js?v=20261230190000"></script>
+ 
+ </body>
+ </html>
+diff --git a/vote.html b/vote.html
+index a28b07e..94d0446 100644
+--- a/vote.html
++++ b/vote.html
+@@ -9,10 +9,10 @@
+ <link rel="icon" type="image/svg+xml" href="materials/logo/2027/gc2027-horizontal-color.svg">
+ <link rel="preload" href="fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="preload" href="fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+-<link rel="stylesheet" href="style.css?v=20261203060116">
++<link rel="stylesheet" href="style.css?v=20261230190000">
+ <script>document.documentElement.classList.add('js')</script>
+-<script src="js/config.js?v=20261203060116"></script>
+-<script src="data/finalists.js?v=20261203060116"></script>
++<script src="js/config.js?v=20261230190000"></script>
++<script src="data/finalists.js?v=20261230190000"></script>
+ </head>
+ <body data-page="vote">
+ <div class="progress" id="progress"></div>
+@@ -62,9 +62,9 @@
+ <div class="lightbox" id="lightbox" hidden><button class="lb-nav lb-prev" aria-label="prev">‹</button><img alt=""><button class="lb-nav lb-next" aria-label="next">›</button><div class="lb-count"></div></div>
+ <script src="vendor/motion.js"></script>
+ <script src="vendor/anime.umd.min.js"></script>
+-<script src="js/i18n.js?v=20261203060116"></script>
+-<script src="js/main.js?v=20261203060116"></script>
+-<script src="js/vote.js?v=20261203060116"></script>
++<script src="js/i18n.js?v=20261230190000"></script>
++<script src="js/main.js?v=20261230190000"></script>
++<script src="js/vote.js?v=20261230190000"></script>
+ 
+ </body>
+ </html>
