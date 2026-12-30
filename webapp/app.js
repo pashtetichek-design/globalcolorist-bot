@@ -8,12 +8,12 @@ const L = {
   en: { home:'Home', tickets:'Tickets', awards:'Contest', ask:'Ask', pick:'Choose a ticket', wait:'Tell me when sales open', waiting:'We’ll tell you when sales open', buy:'Buy ticket', in:'What’s included', dress:'What to wear', venue:'Where and when', program:'Program', speakers:'Speakers', contact:'Message the organizers', girls:'Women', guys:'Men', map:'Open the map', cal:'Add to calendar', date:'Thursday, 20 May 2027', planned:'This is the planned venue. If it changes, we’ll say so here.', awWait:'Tell me when entries open', awWaiting:'We’ll tell you when entries open', apply:'Submit your work', vote:'Vote', rules:'Full rules', how:'How to enter', under:'Up to 2 years', over:'More than 2 years', which:'How long have you worked?', works:'Finalists', askT:'Ask me anything', askP:'I can help with tickets, dress code, venue and the contest.', ph:'Your question', send:'Send', think:'Typing…', msgT:'Message the organizers', msgD:'Teams, partnership, taking part or any question. The reply will come to you in Telegram.', msgPh:'Write your message', sent:'Sent to the organizers', ok:'Done, you’re on the list', phone:'Leave a phone number', err:'That didn’t work. Check your connection and try again.', tgOnly:'This works inside Telegram. Please open the bot.', load:'Couldn’t load. Please try again.', retry:'Try again', soon:'Sales aren’t open yet. Tap a ticket and we’ll message you on the day they start.', open:'Sales are open. Choose your ticket.', faq:'Common questions', extra:'On top of', chips:['Which ticket should I get?','How do I get there?','What should I wear?','Who is speaking?'] },
   pl: { home:'Start', tickets:'Bilety', awards:'Konkurs', ask:'Zapytaj', pick:'Wybierz bilet', wait:'Powiadom o starcie sprzedaży', waiting:'Powiadomimy o starcie sprzedaży', buy:'Kup bilet', in:'Co zawiera', dress:'W co się ubrać', venue:'Gdzie i kiedy', program:'Program', speakers:'Prelegenci', contact:'Napisz do organizatorów', girls:'Kobiety', guys:'Mężczyźni', map:'Otwórz mapę', cal:'Dodaj do kalendarza', date:'czwartek, 20 maja 2027', planned:'To planowane miejsce. Jeśli się zmieni, damy znać tutaj.', awWait:'Powiadom o starcie zgłoszeń', awWaiting:'Powiadomimy o starcie zgłoszeń', apply:'Zgłoś pracę', vote:'Zagłosuj', rules:'Pełny regulamin', how:'Jak wziąć udział', under:'Staż do 2 lat', over:'Staż ponad 2 lata', which:'Jaki masz staż?', works:'Prace finalistów', askT:'Zapytaj o cokolwiek', askP:'Pomogę z biletami, dress code’em, miejscem i konkursem.', ph:'Twoje pytanie', send:'Wyślij', think:'Piszę…', msgT:'Napisz do organizatorów', msgD:'Zespół, partnerstwo, udział lub dowolne pytanie. Odpowiedź przyjdzie na Telegramie.', msgPh:'Napisz wiadomość', sent:'Wysłano do organizatorów', ok:'Gotowe, jesteś na liście', phone:'Zostaw numer telefonu', err:'Nie udało się. Sprawdź internet i spróbuj ponownie.', tgOnly:'To działa w Telegramie. Otwórz bota.', load:'Nie udało się wczytać. Spróbuj ponownie.', retry:'Spróbuj ponownie', soon:'Sprzedaż jeszcze nie ruszyła. Dotknij biletu, a napiszemy w dniu startu.', open:'Sprzedaż trwa. Wybierz swój bilet.', faq:'Częste pytania', extra:'Oprócz tego, co w', chips:['Który bilet wybrać?','Jak dojechać?','W co się ubrać?','Kto wystąpi?'] },
 };
-const COLORS = { fan:'#aee8f0', business:'#7aa2ff', vip:'#ff3fa4', black:'#f0f3f6' };
+const COLORS = { fan:'#f2cf5b', business:'#b79cff', vip:'#f0f3f6', black:'#8f99a6' };
 const ACCENT = { awards:'var(--cobalt)', dress:'var(--fuchsia)' };
 const ICON = {
   home:'<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>', tickets:'<path d="M3 8a2 2 0 012-2h14a2 2 0 012 2v2a2 2 0 000 4v2a2 2 0 01-2 2H5a2 2 0 01-2-2v-2a2 2 0 000-4zM14 6v12"/>',
   awards:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>', ask:'<path d="M4 5h16v11H10l-5 4v-4H4z"/>' };
-let D, lang = 'ru', leads = [], screen = 'home', who = 'w', level = 'novice', chat = [], busy = false;
+let D, PLAN = '', lang = 'ru', leads = [], screen = 'home', who = 'w', level = 'novice', chat = [], busy = false;
 const stack = [];
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
@@ -32,6 +32,10 @@ function toast(m) { const e = $('#toast'); e.textContent = m; e.classList.add('o
 function open(url) { inTg ? tg.openLink(url) : window.open(url, '_blank', 'noopener'); }
 
 const tile = (go, img, label, cls = '', pos = '') => `<button class="tile ${cls}" data-go="${go}" style="background-image:url(/img/${img});${pos ? '--p:' + pos : ''}"><span>${esc(label)}</span></button>`;
+// These three come with the 2027 price list; until the site has them, there is nothing to show.
+const party = act => !(D.extras || []).length ? '' : `<h2>BEAUTY IN BLACK</h2><p class="mut sm">${s('x_dress')}</p><div class="stack" style="margin-top:12px">${D.extras.map(x => `<div class="card extra"><p>${s(x.key)}</p><b>${x.price} €</b>${act(x.id)}</div>`).join('')}</div><p class="sm" style="margin-top:12px">${s('x_incl')}</p><p class="mut sm">${s('x_alc')}</p>`;
+const plan = () => !PLAN || !D.strings.pl_title ? '' : `<h2>${s('pl_title')}</h2><p class="mut sm">${s('pl_note')}</p><div class="planbox">${PLAN.replace(/(data-i18n="(\w+)">)[^<]*/g, (_, a, k) => a + s(k))}</div>`;
+const offers = () => !D.strings.x_sp ? '' : `<div class="stack" style="margin-top:24px">${['x_sp','x_inst'].map(k => `<div class="card"><h3>${s(k)}</h3><p class="mut">${s(k + '_d')}</p></div>`).join('')}<button class="btn ghost" data-go="contact">${esc(t('contact'))}</button></div>`;
 const V = {
   home() {
     const days = Math.max(0, Math.ceil((new Date(D.day + 'T00:00:00+02:00') - Date.now()) / 864e5));
@@ -43,20 +47,23 @@ const V = {
     <h2>${esc(t('faq'))}</h2>${[1,2,3].map(i => `<details class="q"><summary>${s('q'+i)}</summary><p>${s('q'+i+'a')}</p></details>`).join('')}`;
   },
   tickets() {
+    // the button under a tier or a party entry: buy when sales are open, otherwise ask to be told
+    const act = id => D.tickets_open ? `<button class="btn" data-url="checkout.html?tier=${id}">${esc(t('buy'))}</button>` : `<button class="btn ${has('ticket', id) ? 'done' : ''}" data-lead="ticket" data-tier="${id}" ${has('ticket', id) ? 'disabled' : ''}>${esc(has('ticket', id) ? t('waiting') : t('wait'))}</button>`;
     const col = (i, prev) => { // show only what a tier adds to the one before it
       let g = '', out = '';
       for (const f of D.features) {
         if (f.group) { g = f.key; continue; }
-        if (!f.cols[i] || (prev >= 0 && f.cols[prev])) continue;
-        out += `<li>${s(f.key)}</li>`;
+        const v = f.vals && f.vals[i];
+        if (!f.cols[i] || (prev >= 0 && f.cols[prev] && !(v && v !== f.vals[prev]))) continue;
+        out += `<li>${s(f.key)}${v ? ': ' + s(v) : ''}</li>`;
       }
       return out;
     };
     return `<h1>${s('t_title')}</h1><p class="mut">${esc(D.tickets_open ? t('open') : t('soon'))}</p><div class="stack" style="margin-top:20px">${D.tiers.map((x, i) => {
-      const on = has('ticket', x.id), prev = D.tiers[i - 1];
+      const prev = D.tiers[i - 1];
       return `<details class="tier" name="tier" style="--c:${COLORS[x.id]}"><summary><span class="sw"></span><span class="tx"><h3>${esc(x.name)}</h3><p class="mut sm">${s(x.desc)}</p><p class="more">${esc(t('in'))}</p></span><span class="pr">${x.price} €</span></summary>
       <ul>${prev ? `<li class="g">${esc(t('extra'))} ${esc(prev.name)}:</li>` : ''}${col(i, i - 1)}</ul>
-      ${D.tickets_open ? `<button class="btn" data-url="checkout.html?tier=${x.id}">${esc(t('buy'))}</button>` : `<button class="btn ${on ? 'done' : ''}" data-lead="ticket" data-tier="${x.id}" ${on ? 'disabled' : ''}>${esc(on ? t('waiting') : t('wait'))}</button>`}</details>`; }).join('')}</div>`;
+      ${act(x.id)}</details>`; }).join('')}</div>${party(act)}${plan()}${offers()}`;
   },
   dress() {
     const p = who === 'w' ? 'dw' : 'dm', off = who === 'w' ? 4 : 1;
@@ -71,7 +78,7 @@ const V = {
     <div class="stack"><button class="btn" data-url="https://www.google.com/maps/search/?api=1&query=KAIF%20Events%2C%20Kolejowa%2039%2C%20Warszawa">${esc(t('map'))}</button>
     <button class="btn ghost" data-url="https://calendar.google.com/calendar/render?action=TEMPLATE&text=GLOBAL%20COLORIST%202027&dates=20270520/20270521&location=KAIF%20Events%2C%20Kolejowa%2039%2C%20Warszawa">${esc(t('cal'))}</button></div>
     <p class="mut sm" style="margin-top:16px">${esc(t('planned'))}</p>
-    <img class="photo" src="/img/kaif-dance-floor.webp" alt="" loading="lazy">`;
+    <img class="photo" src="/img/kaif-dance-floor.webp" alt="" loading="lazy">${plan()}`;
   },
   program() {
     return `<h1>${s('p_title')}</h1><p class="mut">${esc(t('date'))}</p><div class="rows">${[1,2,3,4,5].map(i => `<div><h3>${s(`p${i}_t`) || ['','','','','Fashion Party','Networking'][i]}</h3><p>${s(`p${i}_d`)}</p></div>`).join('')}</div>
@@ -164,7 +171,7 @@ async function boot() {
   if (V[p.get('s')]) screen = p.get('s');
   try {
     const me = inTg ? post('me', {}).catch(() => null) : null;
-    D = await (await fetch('/api/content')).json();
+    [D, PLAN] = await Promise.all([fetch('/api/content').then(r => r.json()), fetch('/plan.svg').then(r => r.ok ? r.text() : '').catch(() => '')]);
     const m = await me;
     if (m) { leads = m.leads; if (L[m.lang]) lang = m.lang; }
     if (screen !== 'home' && !['tickets','awards','ask'].includes(screen)) stack.push('home');

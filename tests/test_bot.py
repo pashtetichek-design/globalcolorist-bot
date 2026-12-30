@@ -80,11 +80,11 @@ def test_message_limit_and_language(tmp_path):
 
 def test_pages(tmp_path):
     async def f(x):
-        for p in ("/", "/app.js", "/style.css", "/img/hero.webp", "/api/content", "/api/health"):
+        for p in ("/", "/app.js", "/style.css", "/img/hero.webp", "/plan.svg", "/api/content", "/api/health"):
             assert (await x.http.get(p)).status == 200, p
         assert (await x.http.get("/../bot/config.py")).status in (403, 404)
         d = await (await x.http.get("/api/content")).json()
-        assert [t["price"] for t in d["tiers"]] == [100, 200, 500, 1000] and not d["tickets_open"]
+        assert [t["price"] for t in d["tiers"]] == [100, 180, 400] and not d["tickets_open"]
     run(tmp_path, f)
 
 
@@ -130,13 +130,20 @@ def test_finalist_photo(tmp_path, monkeypatch):
 def test_site_parse_switches():
     snap = json.loads(SNAPSHOT.read_text(encoding="utf8"))
     ths = "".join(f'<th data-col="{i}">{t["name"]}<small>{t["price"] + 5} €</small>' for i, t in enumerate(snap["tiers"], 1))
-    row = '<tr><td><span data-i18n="row1_0">x</span></td>' + "".join(f'<td data-col="{i}" class="yes">✓</td>' for i in range(1, 5)) + "</tr>"
+    row = '<tr><td><span data-i18n="row1_0">x</span></td>' + "".join(f'<td data-col="{i}" class="yes">✓</td>' for i in range(1, len(snap["tiers"]) + 1)) + "</tr>"
     many = "".join(f'<p data-i18n="k{i}">т{i}</p>' for i in range(60))
     pages = {"index.html": many, "tickets.html": f"<table><tr>{ths}</tr>{row}</table>", "awards-rules.html": ""}
     cfg = "window.X={\n STRIPE_PUBLISHABLE_KEY: 'pk_live_1',\n ENTRIES_OPEN: true, // no\n VOTING_OPEN: true,\n};"
     d = parse(pages, 'window.GC_I18N = {"k1":{"uk":"у","pl":"p"}};', cfg, [])
     assert d["tickets_open"] and d["entries_open"] and not d["voting_open"]
     assert d["tiers"][0]["price"] == 105 and d["strings"]["k1"] == {"ru": "т1", "uk": "у", "pl": "p"}
+    assert d["extras"] == [] and d["features"] == [{"key": "row1_0", "cols": [True] * len(d["tiers"])}]
+    new = pages["tickets.html"].replace('class="yes">✓</td></tr>', 'class="yes txt"><span data-i18n="seat_vip">y</span></td></tr>')
+    new += '<div class="extra" data-extra="party_fan" data-price="30"><span data-i18n="x_party_fan">z</span></div>'
+    e = parse({**pages, "tickets.html": new}, "x={}", cfg, [])
+    assert e["features"][0]["vals"] == [None, None, "seat_vip"] and e["extras"] == [{"id": "party_fan", "price": 30, "key": "x_party_fan"}]
+    old = pages["tickets.html"].replace("</tr><tr>", '<th data-col="4">VIP BLACK<small>1000 €</small></tr><tr>', 1)
+    assert [t["id"] for t in parse({**pages, "tickets.html": old.replace("</td></tr>", '</td><td data-col="4" class="no">—</td></tr>')}, "x={}", cfg, [])["tiers"]][-1] == "black"
     assert not parse(pages, "x={}", cfg.replace("pk_live_1", "pk_test_1"), [])["tickets_open"]
     with pytest.raises(ValueError):
         parse({**pages, "index.html": ""}, "x={}", cfg, [])

@@ -14,7 +14,7 @@ from . import config
 log = logging.getLogger("site")
 SNAPSHOT = config.ROOT / "bot" / "snapshot.json"
 FORUM_DAY = date(2027, 5, 20)
-TIER_IDS = ("fan", "business", "vip", "black")
+TIER_IDS = {"FAN ZONE": "fan", "BUSINESS": "business", "VIP": "vip", "VIP BLACK": "black"}
 TIER_DESC = {"fan": "t_fan", "business": "t_bus", "vip": "t_vip", "black": "t_blk"}
 PAGES = ("index.html", "tickets.html", "awards-rules.html")
 
@@ -35,24 +35,32 @@ def _strings(pages, i18n):
 
 
 def _tiers(tickets):
+    """Whatever tiers the table has, in its order; an unknown name stops the sync so the last good copy stays."""
     out = []
-    for i, tid in enumerate(TIER_IDS, 1):
-        m = re.search(rf'<th data-col="{i}">([^<]+)<small>\s*([\d\s]+)', tickets)
-        out.append({"id": tid, "name": html.unescape(m[1]).strip(), "price": int(re.sub(r"\s", "", m[2])),
-                    "desc": TIER_DESC[tid]})
+    for name, price in re.findall(r'<th data-col="\d"[^>]*>([^<]+)<small>\s*([\d\s]+)', tickets):
+        tid = TIER_IDS[html.unescape(name).strip()]
+        out.append({"id": tid, "name": html.unescape(name).strip(), "price": int(re.sub(r"\s", "", price)), "desc": TIER_DESC[tid]})
     return out
 
 
-def _features(tickets):
+def _features(tickets, n):
+    """Rows of the table. A cell is yes, no, or a text of its own ("Dance floor"), kept in vals as a string key."""
     out = []
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", tickets, re.S):
         key = re.search(r'data-i18n="([^"]+)"', row)
-        cols = re.findall(r'<td data-col="\d" class="(yes|no)"', row)
-        if key and len(cols) == 4:
-            out.append({"key": key[1], "cols": [c == "yes" for c in cols]})
+        cells = re.findall(r'<td data-col="\d" class="(yes|no)[^"]*">(.*?)</td>', row, re.S)
+        if key and n and len(cells) == n:
+            vals = [(re.search(r'data-i18n="([^"]+)"', c) or [None, None])[1] for _, c in cells]
+            out.append({"key": key[1], "cols": [y == "yes" for y, _ in cells], **({"vals": vals} if any(vals) else {})})
         elif key and "colspan" in row:
             out.append({"key": key[1], "group": True})
     return out
+
+
+def _extras(tickets):
+    """Party entry sold next to the tiers: on its own and as an add-on to FAN ZONE."""
+    return [{"id": i, "price": int(p), "key": k} for i, p, k in re.findall(
+        r'data-extra="(party|party_fan)" data-price="(\d+)"[^>]*>\s*<span data-i18n="([^"]+)"', tickets)]
 
 
 def _flag(cfg, name):
@@ -61,10 +69,12 @@ def _flag(cfg, name):
 
 def parse(pages, i18n_js, config_js, finalists):
     i18n = json.loads(i18n_js[i18n_js.index("{"):i18n_js.rindex("}") + 1])
+    tiers = _tiers(pages["tickets.html"])
     data = {
         "strings": _strings(pages, i18n),
-        "tiers": _tiers(pages["tickets.html"]),
-        "features": _features(pages["tickets.html"]),
+        "tiers": tiers,
+        "features": _features(pages["tickets.html"], len(tiers)),
+        "extras": _extras(pages["tickets.html"]),
         # Sales are open once the site has a Stripe key; before that its checkout page cannot take money.
         "tickets_open": bool(re.search(r"STRIPE_PUBLISHABLE_KEY\s*:\s*['\"]pk_live_", config_js)),
         "entries_open": _flag(config_js, "ENTRIES_OPEN"),
@@ -72,7 +82,7 @@ def parse(pages, i18n_js, config_js, finalists):
         "finalists": [{"id": str(f["id"]), "cat": f["cat"], "num": int(f["num"]), "name": f.get("name", ""),
                        "country": f.get("country", ""), "src": f["src"]} for f in finalists],
     }
-    if len(data["strings"]) < 50 or not data["features"]:
+    if len(data["strings"]) < 50 or not tiers or not data["features"]:
         raise ValueError("site markup changed, keeping the last good copy")
     return data
 
@@ -136,11 +146,14 @@ class Site:
     def knowledge(self):
         """Facts for the AI, in Russian, built from the same data the mini app shows."""
         d, t = self.data, lambda k: self.t(k, "ru")
-        skip = re.compile(r"^(nav_|back_|f_|h_cta|p\d_a|row|g\d|t_|tp_|buy|s_(name|reg|topic)|r_|v_map|d_pal|ru_form|a_(rules|entry|vote))")
+        skip = re.compile(r"^(nav_|back_|f_|h_cta|p\d_a|row|g\d|t_|tp_|buy|s_(name|reg|topic)|r_|x_|pl_|seat_|gift_|v_map|d_pal|ru_form|a_(rules|entry|vote))")
         lines = ["БИЛЕТЫ (EUR):"]
         for i, tier in enumerate(d["tiers"]):
-            has = [t(f["key"]) for f in d["features"] if not f.get("group") and f["cols"][i]]
+            has = [t(f["key"]) + (f": {t(f['vals'][i])}" if f.get("vals") and f["vals"][i] else "")
+                   for f in d["features"] if not f.get("group") and f["cols"][i]]
             lines.append(f"- {tier['name']}: {tier['price']} EUR. {t(tier['desc'])}. Входит: {'; '.join(has)}.")
+        lines += [f"- {t(x['key'])}: {x['price']} EUR." for x in d["extras"]]
+        lines += [f"- {t(k)}" for k in ("x_dress", "x_incl", "x_alc", "x_sp_d", "x_inst_d") if t(k)]
         lines += [
             "Продажа билетов: " + ("ОТКРЫТА, покупка в приложении бота, раздел «Билеты»." if d["tickets_open"]
                                    else "ЕЩЁ НЕ ОТКРЫТА. В приложении бота можно одним нажатием попросить сообщить о старте."),

@@ -253,34 +253,40 @@
    "pl": "Wybierz swój poziom"
   },
   "t_note": {
-   "ru": "Продажи ещё не открыты. Что входит в каждый тариф, объявим позже.",
-   "uk": "Продаж ще не відкрито. Що входить у кожен тариф, оголосимо пізніше.",
-   "en": "Tickets are not on sale yet. Details for each ticket tier will be announced later.",
-   "pl": "Sprzedaż jeszcze się nie rozpoczęła. Co wchodzi w skład każdego pakietu, ogłosimy później."
+   "ru": "Цены предварительные. Продажи ещё не открыты.",
+   "uk": "Ціни попередні. Продаж ще не відкрито.",
+   "en": "Prices are preliminary. Tickets are not on sale yet.",
+   "pl": "Ceny są wstępne. Sprzedaż jeszcze się nie rozpoczęła."
   },
   "t_fan": {
-   "ru": "Сидячие места на втором этаже",
-   "uk": "Сидячі місця на другому поверсі",
-   "en": "Seats on the second floor",
-   "pl": "Miejsca siedzące na drugim piętrze"
+   "ru": "Места слева от бара, вся программа форума",
+   "uk": "Місця ліворуч від бару, вся програма форуму",
+   "en": "Places left of the bar, the full forum program",
+   "pl": "Miejsca na lewo od baru, cały program forum"
   },
   "t_bus": {
-   "ru": "Места на первом этаже, кейтеринг и подарки",
-   "uk": "Місця на першому поверсі, кейтеринг і подарунки",
-   "en": "First-floor seats, catering and gifts",
-   "pl": "Miejsca na pierwszym piętrze, catering i upominki"
+   "ru": "Места на танцполе, фуршет, подарки и вечеринка",
+   "uk": "Місця на танцполі, фуршет, подарунки та вечірка",
+   "en": "Places on the dance floor, buffet, gifts and the party",
+   "pl": "Miejsca na parkiecie, bufet, upominki i impreza"
   },
   "t_vip": {
-   "ru": "Столики у сцены и закрытая встреча со спикерами",
-   "uk": "Столики біля сцени та закрита зустріч зі спікерами",
-   "en": "Tables by the stage and a private meeting with the speakers",
-   "pl": "Stoliki przy scenie i zamknięte spotkanie z prelegentami"
+   "ru": "Диваны у сцены, горячий ужин и вечеринка",
+   "uk": "Дивани біля сцени, гаряча вечеря та вечірка",
+   "en": "Sofas by the stage, hot dinner and the party",
+   "pl": "Sofy przy scenie, ciepła kolacja i impreza"
   },
-  "t_blk": {
-   "ru": "BLACK-зона, отдельное обслуживание и доступ за кулисы",
-   "uk": "BLACK-зона, окреме обслуговування й доступ за лаштунки",
-   "en": "BLACK zone, separate service and backstage access",
-   "pl": "Strefa BLACK, osobna obsługa i wstęp za kulisy"
+  "x_party": {
+   "ru": "Отдельный вход на вечеринку без билета форума",
+   "uk": "Окремий вхід на вечірку без квитка форуму",
+   "en": "Party entry without a forum ticket",
+   "pl": "Wstęp na imprezę bez biletu na forum"
+  },
+  "x_party_fan": {
+   "ru": "Вход на вечеринку для участников FAN ZONE",
+   "uk": "Вхід на вечірку для учасників FAN ZONE",
+   "en": "Party entry for FAN ZONE ticket holders",
+   "pl": "Wstęp na imprezę dla uczestników FAN ZONE"
   },
   "t_cmp": {
    "ru": "Сравнить билеты",
@@ -618,6 +624,12 @@
    "en": "Open in Maps",
    "pl": "Otwórz na mapie"
   },
+  "pl_title": {
+   "ru": "Схема зала",
+   "uk": "Схема зали",
+   "en": "Hall plan",
+   "pl": "Plan sali"
+  },
   "q_eyebrow": {
    "ru": "СПРАВКА",
    "uk": "ДОВІДКА",
@@ -649,10 +661,10 @@
    "pl": "Czy można już kupić bilet?"
   },
   "q2a": {
-   "ru": "Продажи ещё не открыты. Что входит в каждый тариф, объявим позже.",
-   "uk": "Продаж ще не відкрито. Що входить у кожен тариф, оголосимо пізніше.",
-   "en": "Tickets are not on sale yet. Details for each ticket tier will be announced later.",
-   "pl": "Sprzedaż jeszcze się nie rozpoczęła. Co wchodzi w skład każdego pakietu, ogłosimy później."
+   "ru": "Цены предварительные. Продажи ещё не открыты.",
+   "uk": "Ціни попередні. Продаж ще не відкрито.",
+   "en": "Prices are preliminary. Tickets are not on sale yet.",
+   "pl": "Ceny są wstępne. Sprzedaż jeszcze się nie rozpoczęła."
   },
   "q3": {
    "ru": "Как предложить команду или партнёрство?",
@@ -762,179 +774,191 @@
    "en": "Buy ticket",
    "pl": "Kup bilet"
   },
-  "g1": {
-   "ru": "Программа и доступ",
-   "uk": "Програма та доступ",
-   "en": "Program and access",
-   "pl": "Program i dostęp"
+  "row_seat": {
+   "ru": "Расположение мест",
+   "uk": "Розташування місць",
+   "en": "Seating",
+   "pl": "Miejsca"
   },
-  "row1_0": {
-   "ru": "Образовательная программа",
-   "uk": "Освітня програма",
-   "en": "Educational program",
-   "pl": "Program edukacyjny"
+  "seat_fan": {
+   "ru": "Слева от бара",
+   "uk": "Ліворуч від бару",
+   "en": "Left of the bar",
+   "pl": "Na lewo od baru"
   },
-  "row1_1": {
-   "ru": "Выступления международных команд",
-   "uk": "Виступи міжнародних команд",
-   "en": "International team presentations",
-   "pl": "Występy zespołów międzynarodowych"
+  "seat_bus": {
+   "ru": "Танцпол",
+   "uk": "Танцпол",
+   "en": "Dance floor",
+   "pl": "Parkiet"
   },
-  "row1_2": {
-   "ru": "GLOBAL COLORIST AWARDS",
-   "uk": "GLOBAL COLORIST AWARDS",
-   "en": "GLOBAL COLORIST AWARDS",
-   "pl": "GLOBAL COLORIST AWARDS"
+  "seat_vip": {
+   "ru": "Диваны у сцены",
+   "uk": "Дивани біля сцени",
+   "en": "Sofas by the stage",
+   "pl": "Sofy przy scenie"
   },
-  "row1_3": {
-   "ru": "GLOBAL COLORIST PARTY",
-   "uk": "GLOBAL COLORIST PARTY",
-   "en": "GLOBAL COLORIST PARTY",
-   "pl": "GLOBAL COLORIST PARTY"
+  "row_main": {
+   "ru": "GLOBAL COLORIST — основная программа, спикеры",
+   "uk": "GLOBAL COLORIST — основна програма, спікери",
+   "en": "GLOBAL COLORIST — main program, speakers",
+   "pl": "GLOBAL COLORIST — program główny, prelegenci"
   },
-  "row1_4": {
-   "ru": "Вопросы спикерам во время Q&A",
-   "uk": "Запитання спікерам під час Q&A",
-   "en": "Questions to speakers during Q&A",
-   "pl": "Pytania do prelegentów podczas Q&A"
+  "row_awards": {
+   "ru": "GLOBAL COLORIST AWARDS — награждение победителей",
+   "uk": "GLOBAL COLORIST AWARDS — нагородження переможців",
+   "en": "GLOBAL COLORIST AWARDS — awards ceremony",
+   "pl": "GLOBAL COLORIST AWARDS — wręczenie nagród"
   },
-  "row1_5": {
-   "ru": "Фото с приглашёнными спикерами",
-   "uk": "Фото із запрошеними спікерами",
-   "en": "Photos with guest speakers",
-   "pl": "Zdjęcia z gośćmi-prelegentami"
+  "row_masters": {
+   "ru": "GLOBAL MASTERS — выступления международных команд",
+   "uk": "GLOBAL MASTERS — виступи міжнародних команд",
+   "en": "GLOBAL MASTERS — international team shows",
+   "pl": "GLOBAL MASTERS — występy zespołów międzynarodowych"
   },
-  "row1_6": {
-   "ru": "Выставка косметических брендов",
-   "uk": "Виставка косметичних брендів",
-   "en": "Cosmetic brands exhibition",
-   "pl": "Wystawa marek kosmetycznych"
+  "row_party": {
+   "ru": "BEAUTY IN BLACK — вечеринка",
+   "uk": "BEAUTY IN BLACK — вечірка",
+   "en": "BEAUTY IN BLACK — party",
+   "pl": "BEAUTY IN BLACK — impreza"
   },
-  "row1_7": {
-   "ru": "Общение и нетворкинг с брендами",
-   "uk": "Спілкування й нетворкінг із брендами",
-   "en": "Networking with brands",
-   "pl": "Networking z markami"
+  "row_expo": {
+   "ru": "EXPO ZONE: выставка брендов и нетворкинг",
+   "uk": "EXPO ZONE: виставка брендів і нетворкінг",
+   "en": "EXPO ZONE: brand exhibition and networking",
+   "pl": "EXPO ZONE: wystawa marek i networking"
   },
-  "g2": {
-   "ru": "Размещение и обслуживание",
-   "uk": "Розміщення та обслуговування",
-   "en": "Seating and service",
-   "pl": "Miejsca i obsługa"
+  "row_qa": {
+   "ru": "Вопросы спикерам и общие фотографии",
+   "uk": "Запитання спікерам і спільні фото",
+   "en": "Questions to speakers and group photos",
+   "pl": "Pytania do prelegentów i wspólne zdjęcia"
   },
-  "row2_0": {
-   "ru": "Сидячие места, второй этаж",
-   "uk": "Сидячі місця, другий поверх",
-   "en": "Seated places, second floor",
-   "pl": "Miejsca siedzące, drugie piętro"
+  "row_draw": {
+   "ru": "Участие в розыгрыше подарков от брендов",
+   "uk": "Участь у розіграші подарунків від брендів",
+   "en": "Entry in the brand gift draw",
+   "pl": "Udział w losowaniu upominków od marek"
   },
-  "row2_1": {
-   "ru": "Удобные места, первый этаж",
-   "uk": "Зручні місця, перший поверх",
-   "en": "Comfortable places, first floor",
-   "pl": "Wygodne miejsca, pierwsze piętro"
+  "row_food": {
+   "ru": "Фуршет, вода, чай, кофе и безалкогольные напитки",
+   "uk": "Фуршет, вода, чай, кава та безалкогольні напої",
+   "en": "Buffet, water, tea, coffee and soft drinks",
+   "pl": "Bufet, woda, herbata, kawa i napoje bezalkoholowe"
   },
-  "row2_2": {
-   "ru": "VIP-столики возле сцены",
-   "uk": "VIP-столики біля сцени",
-   "en": "VIP tables by the stage",
-   "pl": "Stoliki VIP przy scenie"
+  "row_gifts": {
+   "ru": "Подарки",
+   "uk": "Подарунки",
+   "en": "Gifts",
+   "pl": "Upominki"
   },
-  "row2_3": {
-   "ru": "Эксклюзивная BLACK-зона",
-   "uk": "Ексклюзивна BLACK-зона",
-   "en": "Exclusive BLACK zone",
-   "pl": "Ekskluzywna strefa BLACK"
+  "gift_bus": {
+   "ru": "От партнёров",
+   "uk": "Від партнерів",
+   "en": "From partners",
+   "pl": "Od partnerów"
   },
-  "row2_4": {
-   "ru": "Отдельное обслуживание BLACK SERVICE",
-   "uk": "Окреме обслуговування BLACK SERVICE",
-   "en": "Separate BLACK SERVICE",
-   "pl": "Osobna obsługa BLACK SERVICE"
+  "gift_vip": {
+   "ru": "Расширенные, от партнёров и спикеров",
+   "uk": "Розширені, від партнерів і спікерів",
+   "en": "Extended, from partners and speakers",
+   "pl": "Rozszerzone, od partnerów i prelegentów"
   },
-  "g3": {
-   "ru": "Питание и подарки",
-   "uk": "Харчування та подарунки",
-   "en": "Food and gifts",
-   "pl": "Jedzenie i upominki"
+  "row_photo": {
+   "ru": "Фотоотчёт форума",
+   "uk": "Фотозвіт форуму",
+   "en": "Forum photo report",
+   "pl": "Fotorelacja z forum"
   },
-  "row3_0": {
-   "ru": "Кейтеринг",
-   "uk": "Кейтеринг",
-   "en": "Catering",
-   "pl": "Catering"
+  "row_video": {
+   "ru": "Видеозаписи выступлений спикеров",
+   "uk": "Відеозаписи виступів спікерів",
+   "en": "Recordings of the talks",
+   "pl": "Nagrania wystąpień prelegentów"
   },
-  "row3_1": {
-   "ru": "Вода, кофе, чай, безалкогольные напитки",
-   "uk": "Вода, кава, чай, безалкогольні напої",
-   "en": "Water, coffee, tea, soft drinks",
-   "pl": "Woda, kawa, herbata, napoje bezalkoholowe"
+  "row_queue": {
+   "ru": "Приоритетная регистрация без очереди",
+   "uk": "Пріоритетна реєстрація без черги",
+   "en": "Priority check-in, no queue",
+   "pl": "Rejestracja priorytetowa bez kolejki"
   },
-  "row3_2": {
-   "ru": "Фрукты и закуски на VIP-столах",
-   "uk": "Фрукти та закуски на VIP-столах",
-   "en": "Fruit and snacks at VIP tables",
-   "pl": "Owoce i przekąski przy stolikach VIP"
+  "row_dinner": {
+   "ru": "Горячий ужин в VIP-зоне",
+   "uk": "Гаряча вечеря у VIP-зоні",
+   "en": "Hot dinner in the VIP zone",
+   "pl": "Ciepła kolacja w strefie VIP"
   },
-  "row3_3": {
-   "ru": "4 алкогольных напитка (BLACK BAR)",
-   "uk": "4 алкогольні напої (BLACK BAR)",
-   "en": "4 alcoholic drinks (BLACK BAR)",
-   "pl": "4 napoje alkoholowe (BLACK BAR)"
+  "x_dress": {
+   "ru": "Официальное афтепати · дресс-код: чёрный",
+   "uk": "Офіційне афтепаті · дрес-код: чорний",
+   "en": "Official afterparty · dress code: black",
+   "pl": "Oficjalne afterparty · dress code: czerń"
   },
-  "row3_4": {
-   "ru": "Подарки от партнёров",
-   "uk": "Подарунки від партнерів",
-   "en": "Partner gifts",
-   "pl": "Upominki od partnerów"
+  "x_incl": {
+   "ru": "В билеты BUSINESS и VIP вечеринка уже включена.",
+   "uk": "У квитки BUSINESS і VIP вечірка вже входить.",
+   "en": "BUSINESS and VIP tickets already include the party.",
+   "pl": "Bilety BUSINESS i VIP obejmują już imprezę."
   },
-  "row3_5": {
-   "ru": "Расширенный VIP-пакет подарков",
-   "uk": "Розширений VIP-пакет подарунків",
-   "en": "Extended VIP gift pack",
-   "pl": "Rozszerzony pakiet upominków VIP"
+  "x_alc": {
+   "ru": "Алкогольные напитки не входят в стоимость билетов и оплачиваются отдельно.",
+   "uk": "Алкогольні напої не входять у вартість квитків і оплачуються окремо.",
+   "en": "Alcoholic drinks are not included in ticket prices and are paid for separately.",
+   "pl": "Napoje alkoholowe nie są wliczone w cenę biletów i są płatne osobno."
   },
-  "row3_6": {
-   "ru": "Эксклюзивный BLACK GIFT BOX",
-   "uk": "Ексклюзивний BLACK GIFT BOX",
-   "en": "Exclusive BLACK GIFT BOX",
-   "pl": "Ekskluzywny BLACK GIFT BOX"
+  "x_sp": {
+   "ru": "Специальные предложения",
+   "uk": "Спеціальні пропозиції",
+   "en": "Special offers",
+   "pl": "Oferty specjalne"
   },
-  "g4": {
-   "ru": "Эксклюзивные возможности",
-   "uk": "Ексклюзивні можливості",
-   "en": "Exclusive perks",
-   "pl": "Ekskluzywne przywileje"
+  "x_sp_d": {
+   "ru": "Приходите с подругой, командой или коллегами из салона красоты. Подробности у менеджера.",
+   "uk": "Приходьте з подругою, командою або колегами із салону краси. Подробиці в менеджера.",
+   "en": "Come with a friend, your team or salon colleagues. Ask the manager for details.",
+   "pl": "Przyjdź z przyjaciółką, zespołem lub koleżankami z salonu. Szczegóły u menedżera."
   },
-  "row4_0": {
-   "ru": "Закрытая встреча со спикерами",
-   "uk": "Закрита зустріч зі спікерами",
-   "en": "Private meeting with speakers",
-   "pl": "Zamknięte spotkanie z prelegentami"
+  "x_inst": {
+   "ru": "Билеты в рассрочку",
+   "uk": "Квитки на виплат",
+   "en": "Pay in instalments",
+   "pl": "Bilety na raty"
   },
-  "row4_1": {
-   "ru": "SPEAKERS TABLE — стол со спикерами",
-   "uk": "SPEAKERS TABLE — стіл зі спікерами",
-   "en": "SPEAKERS TABLE — table with speakers",
-   "pl": "SPEAKERS TABLE — stolik z prelegentami"
+  "x_inst_d": {
+   "ru": "Билет можно оплатить частями. Условия у менеджера.",
+   "uk": "Квиток можна оплатити частинами. Умови в менеджера.",
+   "en": "You can pay for a ticket in parts. Ask the manager for terms.",
+   "pl": "Za bilet można zapłacić w częściach. Warunki u menedżera."
   },
-  "row4_2": {
-   "ru": "BLACK SESSION — отдельная встреча",
-   "uk": "BLACK SESSION — окрема зустріч",
-   "en": "BLACK SESSION — separate meeting",
-   "pl": "BLACK SESSION — osobne spotkanie"
+  "pl_note": {
+   "ru": "Предварительная схема зон, а не план расстановки мест.",
+   "uk": "Попередня схема зон, а не план розстановки місць.",
+   "en": "A preliminary plan of the zones, not a seating chart.",
+   "pl": "Wstępny plan stref, nie rozmieszczenie miejsc."
   },
-  "row4_3": {
-   "ru": "BACKSTAGE ACCESS — доступ за кулисы",
-   "uk": "BACKSTAGE ACCESS — доступ за лаштунки",
-   "en": "BACKSTAGE ACCESS",
-   "pl": "WSTĘP ZA KULISY (BACKSTAGE)"
+  "pl_exit": {
+   "ru": "ВЫХОД",
+   "uk": "ВИХІД",
+   "en": "EXIT",
+   "pl": "WYJŚCIE"
   },
-  "row4_4": {
-   "ru": "BLACK PORTRAIT — персональная фотосессия",
-   "uk": "BLACK PORTRAIT — персональна фотосесія",
-   "en": "BLACK PORTRAIT — personal photoshoot",
-   "pl": "BLACK PORTRAIT — osobna sesja zdjęciowa"
+  "pl_bar": {
+   "ru": "БАР",
+   "uk": "БАР",
+   "en": "BAR",
+   "pl": "BAR"
+  },
+  "pl_dance": {
+   "ru": "ТАНЦЕВАЛЬНЫЙ ЗАЛ",
+   "uk": "ТАНЦЮВАЛЬНА ЗАЛА",
+   "en": "DANCE HALL",
+   "pl": "SALA TANECZNA"
+  },
+  "pl_stage": {
+   "ru": "СЦЕНА",
+   "uk": "СЦЕНА",
+   "en": "STAGE",
+   "pl": "SCENA"
   },
   "back_awards": {
    "ru": "Вернуться к фотоконкурсу",
@@ -1097,263 +1121,150 @@
   {
    "id": "business",
    "name": "BUSINESS",
-   "price": 200,
+   "price": 180,
    "desc": "t_bus"
   },
   {
    "id": "vip",
    "name": "VIP",
-   "price": 500,
+   "price": 400,
    "desc": "t_vip"
-  },
-  {
-   "id": "black",
-   "name": "VIP BLACK",
-   "price": 1000,
-   "desc": "t_blk"
   }
  ],
  "features": [
   {
-   "key": "g1",
-   "group": true
-  },
-  {
-   "key": "row1_0",
+   "key": "row_seat",
    "cols": [
     true,
+    true,
+    true
+   ],
+   "vals": [
+    "seat_fan",
+    "seat_bus",
+    "seat_vip"
+   ]
+  },
+  {
+   "key": "row_main",
+   "cols": [
     true,
     true,
     true
    ]
   },
   {
-   "key": "row1_1",
+   "key": "row_awards",
    "cols": [
-    true,
     true,
     true,
     true
    ]
   },
   {
-   "key": "row1_2",
+   "key": "row_masters",
    "cols": [
-    true,
     true,
     true,
     true
    ]
   },
   {
-   "key": "row1_3",
+   "key": "row_party",
    "cols": [
-    true,
-    true,
-    true,
-    true
-   ]
-  },
-  {
-   "key": "row1_4",
-   "cols": [
-    true,
-    true,
-    true,
-    true
-   ]
-  },
-  {
-   "key": "row1_5",
-   "cols": [
-    true,
-    true,
-    true,
-    true
-   ]
-  },
-  {
-   "key": "row1_6",
-   "cols": [
-    true,
-    true,
-    true,
-    true
-   ]
-  },
-  {
-   "key": "row1_7",
-   "cols": [
-    true,
-    true,
-    true,
-    true
-   ]
-  },
-  {
-   "key": "g2",
-   "group": true
-  },
-  {
-   "key": "row2_0",
-   "cols": [
-    true,
-    false,
-    false,
-    false
-   ]
-  },
-  {
-   "key": "row2_1",
-   "cols": [
-    false,
-    true,
-    false,
-    false
-   ]
-  },
-  {
-   "key": "row2_2",
-   "cols": [
-    false,
     false,
     true,
     true
    ]
   },
   {
-   "key": "row2_3",
+   "key": "row_expo",
    "cols": [
-    false,
-    false,
-    false,
-    true
-   ]
-  },
-  {
-   "key": "row2_4",
-   "cols": [
-    false,
-    false,
-    false,
-    true
-   ]
-  },
-  {
-   "key": "g3",
-   "group": true
-  },
-  {
-   "key": "row3_0",
-   "cols": [
-    false,
     true,
     true,
     true
    ]
   },
   {
-   "key": "row3_1",
+   "key": "row_qa",
    "cols": [
-    false,
     true,
     true,
     true
    ]
   },
   {
-   "key": "row3_2",
+   "key": "row_draw",
    "cols": [
-    false,
-    false,
-    true,
-    true
-   ]
-  },
-  {
-   "key": "row3_3",
-   "cols": [
-    false,
-    false,
-    false,
-    true
-   ]
-  },
-  {
-   "key": "row3_4",
-   "cols": [
-    false,
     true,
     true,
     true
    ]
   },
   {
-   "key": "row3_5",
+   "key": "row_food",
    "cols": [
-    false,
     false,
     true,
     true
    ]
   },
   {
-   "key": "row3_6",
+   "key": "row_gifts",
    "cols": [
     false,
-    false,
-    false,
+    true,
     true
+   ],
+   "vals": [
+    null,
+    "gift_bus",
+    "gift_vip"
    ]
   },
   {
-   "key": "g4",
-   "group": true
-  },
-  {
-   "key": "row4_0",
+   "key": "row_photo",
    "cols": [
-    false,
     false,
     true,
     true
    ]
   },
   {
-   "key": "row4_1",
+   "key": "row_video",
    "cols": [
-    false,
     false,
     false,
     true
    ]
   },
   {
-   "key": "row4_2",
+   "key": "row_queue",
    "cols": [
-    false,
     false,
     false,
     true
    ]
   },
   {
-   "key": "row4_3",
+   "key": "row_dinner",
    "cols": [
-    false,
     false,
     false,
     true
    ]
+  }
+ ],
+ "extras": [
+  {
+   "id": "party",
+   "price": 50,
+   "key": "x_party"
   },
   {
-   "key": "row4_4",
-   "cols": [
-    false,
-    false,
-    false,
-    true
-   ]
+   "id": "party_fan",
+   "price": 30,
+   "key": "x_party_fan"
   }
  ],
  "tickets_open": false,

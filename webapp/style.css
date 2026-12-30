@@ -95,3 +95,16 @@ textarea{min-height:130px;border-radius:20px;resize:vertical;margin:12px 0}
 #toast{position:fixed;z-index:9;left:16px;right:16px;bottom:calc(var(--bot) + 78px);max-width:528px;margin:auto;padding:14px 18px;border-radius:16px;background:var(--ink);color:#0b0d10;font-weight:600;opacity:0;transform:translateY(12px);pointer-events:none;transition:.2s}
 #toast.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* hall plan (same drawing and rules as the site) and party entries */
+.planbox{margin-top:12px;padding:8px;border-radius:20px;background:#0a1420}
+.extra{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}.extra p{margin:0}.extra b{font:700 19px Unbounded;white-space:nowrap}.extra .btn{grid-column:1/-1}
+.plan{display:block;width:100%;height:auto;font-family:Onest,system-ui,sans-serif}
+.plan path{fill:none}.plan .w{stroke:#dfe6ee;stroke-width:1.8;stroke-linejoin:round}
+.plan .r{stroke:#8fa3b8;stroke-width:1.6;stroke-dasharray:9 9}.plan .a path{stroke:#dfe6ee;stroke-width:2}
+.plan .fx{fill:#fff;stroke:#fff}.plan .el{stroke:#f0803c;stroke-width:2}
+.plan .ex{stroke:#2fbf62;stroke-width:3}
+.plan text{fill:#f0f3f6;font-size:16px;font-weight:700;text-anchor:middle;paint-order:stroke;stroke:#0a1420;stroke-width:5px;stroke-linejoin:round}
+.plan .xt{font-size:14px;stroke:none;fill:#fff}
+.plan .z{stroke-width:1.5}.plan .z-fan{fill:#f2cf5b55;stroke:#f2cf5b}.plan .z-bus{fill:#a98bf566;stroke:#b79cff}.plan .z-vip{fill:#f0f3f688;stroke:#fff}
+.plan .l{font-size:16px;font-weight:800}.plan .l-fan{font-size:21px;fill:#f7da75}.plan .l-bus{fill:#cdbaff}

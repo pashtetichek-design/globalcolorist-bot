@@ -21,7 +21,8 @@ log = logging.getLogger("bot")
 router = Router()
 router.message.filter(F.chat.type == ChatType.PRIVATE)
 KIND = {"ticket": "🎫 Билет", "awards": "📸 Фотоконкурс", "message": "✍️ Сообщение", "call": "📞 Телефон"}
-TIERS = {"fan": "FAN ZONE", "business": "BUSINESS", "vip": "VIP", "black": "VIP BLACK"}
+TIERS = {"fan": "FAN ZONE", "business": "BUSINESS", "vip": "VIP", "black": "VIP BLACK",
+         "party": "BEAUTY IN BLACK (50 €)", "party_fan": "BEAUTY IN BLACK + FAN ZONE (30 €)"}
 
 
 class Cast(StatesGroup):
